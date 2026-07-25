@@ -13,6 +13,15 @@ st.markdown('''
 <style>
     .stApp { background-color: #f0f4ff; }
     .stChatMessage { border-radius: 12px; }
+    .stChatMessage [data-testid="stMarkdownContainer"],
+    .stChatMessage [data-testid="stMarkdownContainer"] p,
+    .stChatMessage [data-testid="stMarkdownContainer"] li,
+    .stChatMessage [data-testid="stMarkdownContainer"] strong {
+        color: #111111 !important;
+    }
+    .stChatMessage a {
+        color: #003087 !important;
+    }
     h1 { color: #003087 !important; }
 </style>
 ''', unsafe_allow_html=True)
@@ -47,19 +56,21 @@ collection, ai_client = load_agent()
 def ask_eps(question):
     results = collection.query(query_texts=[question], n_results=4)
     context = ''
+    source_urls = []
     for i, doc in enumerate(results['documents'][0]):
         meta = results['metadatas'][0][i]
         context += f'[Source: {meta["source_url"]}]\n{doc}\n\n'
+        if meta['source_url'] not in source_urls:
+            source_urls.append(meta['source_url'])
     msg = ai_client.messages.create(
         model='claude-sonnet-4-6', max_tokens=600,
         messages=[{'role':'user','content':f'''You are a helpful assistant
 for Everett Public Schools. Answer ONLY from the context below.
-If not found say: I could not find this on the EPS website.
-End with the source URL.
+Do not include source URLs in your answer - they will be shown separately.
 CONTEXT: {context}
 QUESTION: {question}'''}]
     )
-    return msg.content[0].text
+    return msg.content[0].text, source_urls
 
 # Page header
 st.title('■ Ask EPS Agent')
@@ -84,21 +95,31 @@ if len(st.session_state.messages) <= 1:
     "What are the school hours?",
     "When is spring break?",
 ]
-for i, s in enumerate(suggestions):
-    if cols[i%2].button(s):
-        st.session_state.messages.append({'role':'user','content':s})
-        with st.chat_message('user'): st.write(s)
-        with st.chat_message('assistant'):
-            with st.spinner('Searching...'):
-                answer = ask_eps(s)
-            st.write(answer)
-        st.session_state.messages.append({'role':'assistant','content':answer})
-        st.rerun()
+    for i, s in enumerate(suggestions):
+        if cols[i%2].button(s):
+            st.session_state.messages.append({'role':'user','content':s})
+            with st.chat_message('user'): st.write(s)
+            with st.chat_message('assistant'):
+                with st.spinner('Searching...'):
+                    answer, sources = ask_eps(s)
+                st.write(answer)
+                if sources:
+                    st.markdown('**■ Sources:**')
+                    for url in sources:
+                        page_name = url.split('/')[-1].replace('-', ' ').title()
+                        st.markdown(f'- [{page_name}]({url})')
+            st.session_state.messages.append({'role':'assistant','content':answer, 'sources':sources})
+            st.rerun()
 
 # Display chat history
 for msg in st.session_state.messages:
     with st.chat_message(msg['role']):
         st.write(msg['content'])
+        if msg['role'] == 'assistant' and msg.get('sources'):
+            st.markdown('**■ Sources:**')
+            for url in msg['sources']:
+                page_name = url.split('/')[-1].replace('-', ' ').title()
+                st.markdown(f'- [{page_name}]({url})')
 
 # Chat input
 if prompt := st.chat_input('Ask about EPS...'):
@@ -109,6 +130,11 @@ if prompt := st.chat_input('Ask about EPS...'):
     # Get and show agent answer
     with st.chat_message('assistant'):
         with st.spinner('Searching EPS website...'):
-            answer = ask_eps(prompt)
+            answer, sources = ask_eps(prompt)
         st.write(answer)
-    st.session_state.messages.append({'role':'assistant','content':answer})
+        if sources:
+            st.markdown('**■ Sources:**')
+            for url in sources:
+                page_name = url.split('/')[-1].replace('-', ' ').title()
+                st.markdown(f'- [{page_name}]({url})')
+    st.session_state.messages.append({'role':'assistant','content':answer, 'sources':sources})
