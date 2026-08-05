@@ -24,6 +24,15 @@ for filename in os.listdir('data/clean'):
     for line in lines[:3]:
         if 'SOURCE URL:' in line:
             source_url = line.replace('SOURCE URL:','').strip()
+
+    # Detect whether this cleaned source originated from a PDF file.
+    is_pdf = page_name in [
+        'student_handbook',
+        'athletic_handbook',
+        'school_calendar',
+        'meal_application'
+    ]
+
     content = ' '.join(lines[3:])
     chunks = chunk_text(content)
     for i, chunk in enumerate(chunks):
@@ -31,6 +40,7 @@ for filename in os.listdir('data/clean'):
             'id':          f'{page_name}_chunk_{i}',
             'page_name':   page_name,
             'source_url':  source_url,
+            'source_type': 'pdf' if is_pdf else 'web',
             'text':        chunk
         })  
     print(f'{page_name}: {len(chunks)} chunks')

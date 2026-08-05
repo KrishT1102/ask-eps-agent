@@ -56,12 +56,17 @@ collection, ai_client = load_agent()
 def ask_eps(question):
     results = collection.query(query_texts=[question], n_results=4)
     context = ''
-    source_urls = []
+    sources = []
+    seen_sources = set()
     for i, doc in enumerate(results['documents'][0]):
         meta = results['metadatas'][0][i]
         context += f'[Source: {meta["source_url"]}]\n{doc}\n\n'
-        if meta['source_url'] not in source_urls:
-            source_urls.append(meta['source_url'])
+        source_url = meta.get('source_url', '')
+        source_type = meta.get('source_type', 'web')
+        source_key = (source_url, source_type)
+        if source_url and source_key not in seen_sources:
+            seen_sources.add(source_key)
+            sources.append(source_key)
     msg = ai_client.messages.create(
         model='claude-sonnet-4-6', max_tokens=600,
         messages=[{'role':'user','content':f'''You are a helpful assistant
@@ -70,7 +75,7 @@ Do not include source URLs in your answer - they will be shown separately.
 CONTEXT: {context}
 QUESTION: {question}'''}]
     )
-    return msg.content[0].text, source_urls
+    return msg.content[0].text, sources
 
 # Page header
 st.title('■ Ask EPS Agent')
@@ -105,9 +110,11 @@ if len(st.session_state.messages) <= 1:
                 st.write(answer)
                 if sources:
                     st.markdown('**■ Sources:**')
-                    for url in sources:
-                        page_name = url.split('/')[-1].replace('-', ' ').title()
-                        st.markdown(f'- [{page_name}]({url})')
+                    for url, stype in sources:
+                        icon = '[PDF]' if stype == 'pdf' else '[WEB]'
+                        label = 'PDF Document' if stype == 'pdf' else 'EPS Website'
+                        page = url.split('/')[-1].replace('-', ' ').title()
+                        st.markdown(f'{icon} **{label}** - [{page}]({url})')
             st.session_state.messages.append({'role':'assistant','content':answer, 'sources':sources})
             st.rerun()
 
@@ -117,9 +124,11 @@ for msg in st.session_state.messages:
         st.write(msg['content'])
         if msg['role'] == 'assistant' and msg.get('sources'):
             st.markdown('**■ Sources:**')
-            for url in msg['sources']:
-                page_name = url.split('/')[-1].replace('-', ' ').title()
-                st.markdown(f'- [{page_name}]({url})')
+            for url, stype in msg['sources']:
+                icon = '[PDF]' if stype == 'pdf' else '[WEB]'
+                label = 'PDF Document' if stype == 'pdf' else 'EPS Website'
+                page = url.split('/')[-1].replace('-', ' ').title()
+                st.markdown(f'{icon} **{label}** - [{page}]({url})')
 
 # Chat input
 if prompt := st.chat_input('Ask about EPS...'):
@@ -134,7 +143,9 @@ if prompt := st.chat_input('Ask about EPS...'):
         st.write(answer)
         if sources:
             st.markdown('**■ Sources:**')
-            for url in sources:
-                page_name = url.split('/')[-1].replace('-', ' ').title()
-                st.markdown(f'- [{page_name}]({url})')
+            for url, stype in sources:
+                icon = '[PDF]' if stype == 'pdf' else '[WEB]'
+                label = 'PDF Document' if stype == 'pdf' else 'EPS Website'
+                page = url.split('/')[-1].replace('-', ' ').title()
+                st.markdown(f'{icon} **{label}** - [{page}]({url})')
     st.session_state.messages.append({'role':'assistant','content':answer, 'sources':sources})
