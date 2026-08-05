@@ -1,0 +1,35 @@
+from pypdf import PdfReader
+import os
+
+# Map each PDF file to its source URL
+PDF_SOURCES = {
+    'student_handbook.pdf': 'https://www.everettsd.org/student-handbook',
+    'athletic_handbook.pdf': 'https://www.everettsd.org/athletics',
+    'school_calendar.pdf': 'https://www.everettsd.org/district-calendar',
+    'meal_application.pdf': 'https://www.everettsd.org/food-nutrition-services',
+}
+
+os.makedirs('data/raw', exist_ok=True)
+
+for filename, source_url in PDF_SOURCES.items():
+    pdf_path = f'data/pdfs/{filename}'
+    if not os.path.exists(pdf_path):
+        print(f'Skipping {filename} — not found')
+        continue
+    try:
+        reader = PdfReader(pdf_path)
+        full_text = ''
+        for i, page in enumerate(reader.pages):
+            text = page.extract_text()
+            if text: full_text += text + '\n'
+        page_name = filename.replace('.pdf','')
+        out_path = f'data/raw/{page_name}.txt'
+        with open(out_path,'w',encoding='utf-8') as f:
+            f.write(f'SOURCE URL: {source_url}\n')
+            f.write(f'PAGE NAME: {page_name}\n')
+            f.write('='*50 + '\n')
+            f.write(full_text)
+        print(f'Extracted {filename}: {len(full_text)} chars, {len(reader.pages)} pages')
+    except Exception as e:
+        print(f'Error on {filename}: {e}')
+print('All PDFs extracted!')
