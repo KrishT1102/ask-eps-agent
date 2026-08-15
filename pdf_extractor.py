@@ -5,6 +5,11 @@ import os
 PDF_SOURCES = {
     'student_handbook.pdf': 'https://www.everettsd.org/student-handbook',
     'athletic_handbook.pdf': 'https://www.everettsd.org/athletics',
+    'athletics.pdf': 'https://www.everettsd.org/athletics',
+    'guidance_for_families.pdf': 'https://www.everettsd.org/special-services/guidance-for-families',
+    'international_baccalaureate_ib.pdf': 'https://www.everettsd.org/choice-programs/international-baccalaureate-ib',
+    'transportation.pdf': 'https://www.everettsd.org/transportation',
+    'safety_security.pdf': 'https://www.everettsd.org/safety-security',
     'school_calendar.pdf': 'https://www.everettsd.org/district-calendar',
     'meal_application.pdf': 'https://www.everettsd.org/food-nutrition-services',
 }

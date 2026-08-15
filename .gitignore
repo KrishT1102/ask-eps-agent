@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+test.pdf
+data/pdfs/
+data/vectordb/
+.env
+__pycache__/
+*.pyc
+data/

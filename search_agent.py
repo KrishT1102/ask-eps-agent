@@ -92,11 +92,26 @@ QUESTION: {question}'''}]
 
 # Test with your 20 questions from Week 1!
 test_questions = [
-"When is the first day of school?",
-"What time does school start for elementary, middle school, and high school?",
-"How do I apply for free lunch?",
-"What sports does the district offer?",
-"How do I enroll my child?",
+    "When does school start in September 2026?",
+    "When is spring break?",
+    "How do I apply for free lunch?",
+    "What time does school start?",
+    "How do I enroll a new student?",
+    "What is the school meal program?",
+    "How do I get a bus for my child?",
+    "What are the holiday break dates?",
+    "What does IB stand for, and how long is the program?",
+    "What grade levels does the Advanced Learning program serve?",
+    "What distinguishes Sequoia High School from other schools mentioned?",
+    "What is the purpose of the 'Family Engagement' program?",
+    "What is the 'Student Support Services' program, and who is it for?",
+    "What is the 'Special Education' program, and who is it for?",
+    "What is the 'English Language Learners' program, and who is it for?",
+    "What is the 'Career and Technical Education' program, and who is it for?",
+    "What is the 'Athletics' program, and who is it for?",
+    "What is the 'Fine Arts' program, and who is it for?",
+    "What is the 'Health and Wellness' program, and who is it for?",
+    "What is the 'Transportation' program, and who is it for?"
 ]
 
 if __name__ == '__main__':  

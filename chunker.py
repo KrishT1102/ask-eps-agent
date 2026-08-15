@@ -3,7 +3,7 @@ from pydoc import text
 
 os.makedirs('data/chunks', exist_ok=True)
 
-def chunk_text(text, chunk_size=800, overlap=100):
+def chunk_text(text, chunk_size=600, overlap=100):
     words = text.split()
     chunks = []
     start = 0
