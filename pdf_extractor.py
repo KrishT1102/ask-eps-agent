@@ -12,6 +12,7 @@ PDF_SOURCES = {
     'safety_security.pdf': 'https://www.everettsd.org/safety-security',
     'school_calendar.pdf': 'https://www.everettsd.org/district-calendar',
     'meal_application.pdf': 'https://www.everettsd.org/food-nutrition-services',
+    'high_school_course_catalog_2026_2027.pdf': 'https://www.everettsd.org/high-school-course-catalog',
 }
 
 os.makedirs('data/raw', exist_ok=True)
