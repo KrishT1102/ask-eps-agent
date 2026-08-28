@@ -32,7 +32,8 @@ for i in range(0, len(chunks), batch_size):
         documents=[c['text'] for c in batch],
         ids= [c['id'] for c in batch],
         metadatas=[{'page_name': c['page_name'],
-            'source_url': c['source_url']}
+            'source_url': c['source_url'],
+            'source_type': c.get('source_type', 'web')}
             for c in batch],
 
     )

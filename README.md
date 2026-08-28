@@ -14,6 +14,11 @@ Uses an AI Agent to run through the various pages throughout everett public scho
 Flow diagram:
 Question -> ChromaDB -> Claude -> Answer
 
+## Knowledge Base
+- Web page chunks: 175
+- PDF chunks: 137
+- Total chunks: 312
+
 ## Accuracy
 Improved from 82% to 90% by upgrading to semantic search.
 

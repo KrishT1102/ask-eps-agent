@@ -15,6 +15,7 @@ DOC_PAGES = {
     "school_calendar.pdf": "https://www.everettsd.org/district-calendar",
     "free_reduced_meal_application.pdf": "https://www.everettsd.org/food-nutrition-services/child-nutrition-eligibility-and-education-benefit-application",
     "school_board_policy.pdf": "https://www.everettsd.org/about-us/school-board",
+    "EPS-HS Course Catalog Book Document 2026-27.pdf": "https://docushare.everett.k12.wa.us/docushare/dsweb/Get/Document-122713/EPS-HS%20Course%20Catalog%20Book%20Document%202026-27.pdf",
 }
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"

@@ -30,7 +30,9 @@ for filename in os.listdir('data/clean'):
         'student_handbook',
         'athletic_handbook',
         'school_calendar',
-        'meal_application'
+        'meal_application',
+        'high_school_course_catalog_2026_2027',
+        'middle_school_course_catalog_2026_2027'
     ]
 
     content = ' '.join(lines[3:])

@@ -12,7 +12,8 @@ PDF_SOURCES = {
     'safety_security.pdf': 'https://www.everettsd.org/safety-security',
     'school_calendar.pdf': 'https://www.everettsd.org/district-calendar',
     'meal_application.pdf': 'https://www.everettsd.org/food-nutrition-services',
-    'high_school_course_catalog_2026_2027.pdf': 'https://www.everettsd.org/high-school-course-catalog',
+    'EPS-HS Course Catalog Book Document 2026-27.pdf': 'https://docushare.everett.k12.wa.us/docushare/dsweb/Get/Document-122713/EPS-HS%20Course%20Catalog%20Book%20Document%202026-27.pdf',
+    'middle_school_course_catalog_2026_2027.pdf': 'https://www.everettsd.org/middle-school-course-catalog',
 }
 
 os.makedirs('data/raw', exist_ok=True)
@@ -29,6 +30,8 @@ for filename, source_url in PDF_SOURCES.items():
             text = page.extract_text()
             if text: full_text += text + '\n'
         page_name = filename.replace('.pdf','')
+        if filename == 'EPS-HS Course Catalog Book Document 2026-27.pdf':
+            page_name = 'high_school_course_catalog_2026_2027'
         out_path = f'data/raw/{page_name}.txt'
         with open(out_path,'w',encoding='utf-8') as f:
             f.write(f'SOURCE URL: {source_url}\n')

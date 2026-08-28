@@ -13,7 +13,7 @@ def clean_text(text):
     for line in lines:
         line = line.strip()
         if not line: continue # skip empty
-        if len(line) < 20: continue # skip menu items
+        if len(line) < 20 and not line.startswith('AP '): continue # skip menu items
         if any(n in line.lower() for n in NOISE): continue
         cleaned.append(line)
     return '\n'.join(cleaned)
