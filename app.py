@@ -4,6 +4,10 @@ import anthropic
 import os
 from dotenv import load_dotenv
 
+# Add at very top of app.py after imports
+from setup_cloud import build_db_if_needed
+build_db_if_needed() # Builds DB on first startup
+
 load_dotenv()
 
 st.set_page_config(page_title='Ask EPS', page_icon='■', layout='centered')

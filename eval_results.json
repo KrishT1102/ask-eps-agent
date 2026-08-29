@@ -1,6 +1,6 @@
 {
-  "accuracy": 73.0,
-  "passed": 73,
+  "accuracy": 70.0,
+  "passed": 70,
   "total": 100,
   "category_scores": {
     "academics": {
@@ -19,14 +19,14 @@
       "accuracy": 80.0
     },
     "counseling": {
-      "passed": 4,
+      "passed": 5,
       "total": 5,
-      "accuracy": 80.0
+      "accuracy": 100.0
     },
     "employment": {
-      "passed": 2,
+      "passed": 3,
       "total": 4,
-      "accuracy": 50.0
+      "accuracy": 75.0
     },
     "enrollment": {
       "passed": 7,
@@ -34,9 +34,9 @@
       "accuracy": 87.5
     },
     "food_nutrition": {
-      "passed": 4,
+      "passed": 5,
       "total": 10,
-      "accuracy": 40.0
+      "accuracy": 50.0
     },
     "handbook_policy": {
       "passed": 1,
@@ -49,24 +49,24 @@
       "accuracy": 60.0
     },
     "parent_resources": {
-      "passed": 1,
+      "passed": 2,
       "total": 3,
-      "accuracy": 33.33333333333333
+      "accuracy": 66.66666666666666
     },
     "payments": {
-      "passed": 4,
+      "passed": 2,
       "total": 4,
-      "accuracy": 100.0
+      "accuracy": 50.0
     },
     "safety": {
-      "passed": 4,
+      "passed": 3,
       "total": 5,
-      "accuracy": 80.0
+      "accuracy": 60.0
     },
     "school_hours": {
-      "passed": 5,
+      "passed": 3,
       "total": 6,
-      "accuracy": 83.33333333333334
+      "accuracy": 50.0
     },
     "special_ed": {
       "passed": 5,
@@ -74,14 +74,14 @@
       "accuracy": 83.33333333333334
     },
     "summer_programs": {
-      "passed": 2,
+      "passed": 1,
       "total": 4,
-      "accuracy": 50.0
+      "accuracy": 25.0
     },
     "transportation": {
-      "passed": 7,
+      "passed": 6,
       "total": 8,
-      "accuracy": 87.5
+      "accuracy": 75.0
     }
   },
   "results": [
@@ -95,7 +95,7 @@
         "2026": true,
         "September": false
       },
-      "answer": "Based on the context provided, there is a mention that **Everett Public Schools is planning ahead for the 2026-27 school year and would like to share potential start dates**, but the **specific start date is not included** in the information provided.\n\nFor the most up-to-date information on the 2026-27 school year start date, I recommend visiting the Everett Public Schools website at **everettsd.org** or checking the district calendar directly."
+      "answer": "Based on the context provided, there is a mention that **Everett Public Schools is planning ahead for the 2026-27 school year and would like to share potential start dates**, but the **specific start date is not included** in the information provided.\n\nFor the exact start date, I'd recommend visiting the Everett Public Schools website at **everettsd.org** to find the updated 2026-27 student calendar details."
     },
     {
       "id": 2,
@@ -107,7 +107,7 @@
         "Labor Day": true,
         "September": true
       },
-      "answer": "Based on the calendar information provided, **Labor Day is on Monday, September 1, 2025**. However, the context only mentions it as a single day (Labor Day), not as a \"break.\" It is listed as a no-school day for the 2025-2026 school year."
+      "answer": "Based on the calendar information provided, **Labor Day is September 1, 2025**. It is listed as a single day (not a multi-day break), meaning there is no school on that day."
     },
     {
       "id": 3,
@@ -120,7 +120,7 @@
         "December": true,
         "January": true
       },
-      "answer": "Based on the calendar information provided, **Winter Break runs from December 22, 2025 through January 2, 2026**."
+      "answer": "Based on the calendar information provided, **Winter Break runs from December 22 to January 2** (with January 1 also being observed as New Year's Day)."
     },
     {
       "id": 4,
@@ -133,7 +133,7 @@
         "2027": true,
         "April": true
       },
-      "answer": "Based on the information provided in the context, I don't have details about Spring Break in 2027. The context only includes calendar information for the **2025-2026 school year**, which shows Spring Break as **April 6-10, 2026**.\n\nFor 2026-2027 calendar information, I'd recommend checking the Everett Public Schools district calendar directly at **everettsd.org/district-calendar**."
+      "answer": "Based on the information provided in the context, I can only confirm that **Spring Break for the 2025-2026 school year is April 6-10, 2026**. There is no information in the context about Spring Break dates for 2027."
     },
     {
       "id": 5,
@@ -146,7 +146,7 @@
         "2027": true,
         "June": false
       },
-      "answer": "Based on the information provided in the context, the **last day of school for the 2026-2027 school year is not available**. The context only notes that Everett Public Schools is **planning** for students in grades 1-12 to start the 2026-27 school year on **Wednesday, September 2, 2026**, and kindergarten students to begin on **Tuesday, September 8, 2026**, but adds that **these dates are not final** and are subject to collective bargaining.\n\nNo end date for the 2026-2027 school year is listed in the available information."
+      "answer": "Based on the information provided in the context, the last day of school for the **2026-2027** school year is **not available**. The context only notes that grades 1-12 are **tentatively planned to start** the 2026-27 school year on **September 2, 2026**, and kindergartners on **September 8, 2026**, but states that **these dates are not final**.\n\nNo information about the end date for the 2026-2027 school year is included in the provided context."
     },
     {
       "id": 6,
@@ -158,19 +158,19 @@
         "early release": true,
         "calendar": true
       },
-      "answer": "Based on the 2025-2026 Student Calendar, there are **Early Release Days** scheduled. Specifically, the calendar notes the following early release events:\n\n- **Early Release Days** end **2\u00bd hours early** for all students\n- **Learning Improvement Fridays (LIF)** end **75 minutes early** for all students\n- **November 7, 2025** - All students (early release)\n- **December 19, 2025** - All students (early release)\n\nHowever, the context doesn't provide a complete list of all Early Release Days for the semester. For the most accurate and complete schedule, I'd recommend visiting the full district calendar at **everettsd.org/district-calendar**."
+      "answer": "Based on the context provided, I can only find one reference to an early release: **all students are released 75 minutes early** on a specific date (**September 10, 2024**), which also notes it is a transition graduation day for Project Search and GOAL programs.\n\nHowever, I don't have complete semester calendar information to give you a full list of early release days. I'd recommend checking the **Everett Public Schools district calendar** directly at **https://www.everettsd.org/district-calendar** for the most up-to-date and complete schedule."
     },
     {
       "id": 7,
       "category": "calendar",
       "question": "When does second semester begin?",
       "source_page": "calendar",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
         "second semester": true,
-        "January": true
+        "January": false
       },
-      "answer": "Based on the district calendar, **second semester begins on January 26, 2026**."
+      "answer": "Based on the information provided in the context, I **cannot answer** that question. The context does not include specific dates for when the second semester begins.\n\nFor accurate semester start dates, I'd recommend contacting your school's counseling department or checking the Everett Public Schools district website directly."
     },
     {
       "id": 8,
@@ -182,19 +182,19 @@
         "Veterans Day": true,
         "November": true
       },
-      "answer": "Based on the district calendar, **November 11, 2025 (Veterans Day) appears to be a regular school day** for Everett Public Schools. It is listed on the calendar but is not marked as a holiday, no-school day, or non-instructional day."
+      "answer": "Based on the district calendar, **Veterans Day (November 11, 2025) appears to be a regular school day**. It is not listed as a holiday, no-school day, or non-instructional day. The calendar only notes it as **\"Nov 11, 2025 Veterans Day\"** without indicating that school is canceled."
     },
     {
       "id": 9,
       "category": "calendar",
       "question": "What holidays does EPS observe in November?",
       "source_page": "calendar",
-      "passed": false,
+      "passed": true,
       "keywords_found": {
         "November": true,
-        "holiday": false
+        "holiday": true
       },
-      "answer": "Based on the district calendar, Everett Public Schools observes the following in November:\n\n- **Veterans Day** - November 11, 2025\n- **Thanksgiving Break, including Native American Heritage Day** - November 26-28, 2025\n\nAdditionally, **November 3-4, 2025** are Non-Instructional Work Days (no school for elementary/middle schools due to fall conferences; full school day for high schools), and **November 7, 2025** is an Early Release Day for all students."
+      "answer": "Based on the context, Everett Public Schools observes the following holidays/breaks in November:\n\n- **Veterans Day** \u2013 November 11, 2025\n- **Thanksgiving Break, including Native American Heritage Day** \u2013 November 26-28, 2025\n\nAdditionally, there are **Non-Instructional Work Days** on **November 3-4, 2025**, and an early release day for **all students on November 7, 2025**."
     },
     {
       "id": 10,
@@ -218,7 +218,7 @@
         "snow": true,
         "makeup days": true
       },
-      "answer": "Based on the information provided in the context, there is **no specific mention** of a set number of snow makeup days built into the calendar. The context only notes that **June 16 and beyond are potential inclement weather make-up days**, but does not specify a number of days set aside for this purpose."
+      "answer": "Based on the information provided in the context, there is **no specific mention** of a set number of snow makeup days built into the calendar. The context only references that **June 16 and beyond** are designated as \"Potential inclement weather make-up days,\" but does not specify a number of days built in for that purpose."
     },
     {
       "id": 12,
@@ -230,7 +230,7 @@
         "parent-teacher": true,
         "conference": true
       },
-      "answer": "Based on the context provided, there is no specific information about when parent-teacher conference days are scheduled. The context only mentions that **fall conferences** result in no school for elementary/middle schools (with a full school day for high schools), and references the possibility of scheduling attendance-related conferences on **regularly scheduled parent-teacher conference days** if they fall within 30 days of certain absences. However, the specific dates for parent-teacher conferences are not listed in the available information.\n\nFor accurate scheduling information, I would recommend visiting the **Everett Public Schools district calendar** at [everettsd.org/district-calendar](https://www.everettsd.org/district-calendar)."
+      "answer": "Based on the context provided, there is no specific information about when parent-teacher conference days are scheduled. The context only mentions that **elementary and middle schools have no school on fall conference days** (with high schools having a full school day), and references the possibility of scheduling attendance conferences on **regularly scheduled parent-teacher conference days** if they fall within 30 days of certain absences.\n\nFor specific dates of parent-teacher conferences, I would recommend checking the **Everett Public Schools district calendar** at [everettsd.org/district-calendar](https://www.everettsd.org/district-calendar)."
     },
     {
       "id": 13,
@@ -242,7 +242,7 @@
         "mid-winter break": true,
         "February": true
       },
-      "answer": "Yes, there is a **Mid-winter Break in February**. According to the calendar, it runs from **February 16-20, 2026**, and it includes **President's Day**."
+      "answer": "Yes, according to the calendar, there is a **Mid-winter Break from February 16-20, 2026**, which also includes **President's Day**."
     },
     {
       "id": 14,
@@ -255,7 +255,7 @@
         "fall": true,
         "students": true
       },
-      "answer": "Based on the context provided, I don't have information about when teachers return before students in the fall. The context does not include details about teacher return dates or pre-school year staff schedules. For this information, I would recommend checking the **Everett Public Schools district calendar** at **everettsd.org/district-calendar** or contacting the district directly at **425-385-4000**."
+      "answer": "Based on the context provided, I **cannot answer** that question. The documents available do not contain information about when teachers return before students in the fall.\n\nFor this information, I recommend:\n- Visiting **everettsd.org/district-calendar**\n- Calling Everett Public Schools at **425-385-4000**"
     },
     {
       "id": 15,
@@ -268,7 +268,7 @@
         "graduation": true,
         "last day": true
       },
-      "answer": "Based on the information provided in the context, I **cannot answer** that question. The context includes graduation dates for the high schools (Sequoia HS on June 11, 2026, and Cascade HS, H.M. Jackson HS, and Everett HS on June 13, 2026), but it does **not specify the last day of school for seniors** before those graduation ceremonies.\n\nFor more details, I'd recommend visiting **everettsd.org** or contacting your specific high school directly."
+      "answer": "Based on the context provided, there is **no specific information** about the last day for seniors before graduation. The context only mentions graduation dates for specific high schools (e.g., Sequoia HS on June 11, 2026, and Cascade HS, HM Jackson HS, and Everett HS on June 13, 2026), but does not specify when seniors' last day of classes is prior to graduation.\n\nFor this information, I'd recommend contacting your specific high school directly or checking the school's website."
     },
     {
       "id": 16,
@@ -280,7 +280,7 @@
         "lunch": false,
         "cost": false
       },
-      "answer": "Based on the context provided, I can see that **Meal Prices & Payment** is listed as a section on the Everett Public Schools Food & Nutrition Services page, but the **specific prices are not included** in the information provided to me.\n\nFor accurate meal pricing, I recommend:\n- Visiting **everettsd.org/food-nutrition-services** directly to check the Meal Prices & Payment section\n- Contacting Food & Nutrition Services at **foodservices@everettsd.org** or **425-385-4380**\n- Visiting them in person at **3900 Broadway, Everett, WA 98201**"
+      "answer": "Based on the context provided, I can see that **Meal Prices** are mentioned as a topic on the Food & Nutrition Services page, but the **specific prices are not included** in the information provided to me.\n\nFor accurate meal pricing, I recommend:\n- Visiting **everettsd.org/food-nutrition-services** directly to check the Meal Prices & Payment section\n- Contacting Food & Nutrition Services at **foodservices@everettsd.org** or calling their department\n\nYou can also **add money to your child's meal account online or at school** through that same page."
     },
     {
       "id": 17,
@@ -294,19 +294,19 @@
         "lunch": false,
         "apply": true
       },
-      "answer": "## Applying for Free or Reduced-Price Meals\n\nBased on the information available, you can apply through the **Child Nutrition Eligibility and Education Benefit (CNEEB) application**, which helps families determine eligibility for free or reduced-price meals and other educational benefits.\n\n### To Get Started:\nYou can contact the **Food & Nutrition Department** directly for assistance:\n\n- \ud83d\udccd **Address:** 3900 Broadway, Everett, WA 98201\n- \ud83d\udce7 **Email:** foodservices@everettsd.org\n- \ud83d\udcde **Phone:** 425-385-4380\n\n### Additional Benefits You May Qualify For:\nIf your family meets the income guidelines, you may also be eligible for:\n- Increased funding to support student learning\n- Technology support and internet/utility discounts\n- Reduced college application fees\n- Discounted SAT, ACT, and AP test fees, plus scholarship opportunities\n\n> **Note:** The context does not provide specific step-by-step instructions for completing the CNEEB application. For detailed guidance on how to apply, I recommend visiting **everettsd.org/food-nutrition-services** or contacting the Food & Nutrition Department directly using the contact information above."
+      "answer": "## Applying for Free or Reduced-Price Meals\n\nBased on the information provided, you can apply through the **Child Nutrition Eligibility and Education Benefit (CNEEB) application**, which helps families determine eligibility for free or reduced-price meals and other educational benefits.\n\n### To Apply or Get More Information:\n\nYou can contact the Food & Nutrition Services department directly:\n\n- \ud83d\udccd **Address:** 3900 Broadway, Everett, WA 98201\n- \ud83d\udce7 **Email:** foodservices@everettsd.org\n- \ud83c\udf10 **Website:** everettsd.org/food-nutrition-services\n\n### Additional Benefits You May Qualify For:\nIf you meet the income guidelines, in addition to free meals, your family may also be eligible for:\n- Increased funding to support student learning\n- Technology support and discounts for internet and some utilities\n- Reduced college application fees\n- Discounted SAT, ACT, and AP test fees, plus scholarship opportunities\n\n> **Note:** For specific details on how to complete and submit the CNEEB application, I'd recommend visiting the Food & Nutrition Services page on the Everett Public Schools website or contacting the department directly using the information above."
     },
     {
       "id": 18,
       "category": "food_nutrition",
       "question": "What are the income guidelines for free lunch?",
       "source_page": "food_nutrition",
-      "passed": false,
+      "passed": true,
       "keywords_found": {
         "income guidelines": true,
-        "free lunch": false
+        "free lunch": true
       },
-      "answer": "Based on the information provided in the context, the specific income guidelines for free or reduced-price meals are **not listed**. The context only mentions that families can determine their eligibility by completing the **Child Nutrition Eligibility and Education Benefit (CNEEB) application**.\n\nFor more details on income eligibility guidelines, I'd recommend:\n- Visiting **everettsd.org/food-nutrition-services**\n- Contacting Food & Nutrition Services at **425-385-4380**\n- Emailing **foodservices@everettsd.org**"
+      "answer": "Based on the context provided, **specific income guidelines for free lunch are not listed**. The context only mentions that families can apply through the **Child Nutrition Eligibility and Education Benefit (CNEEB) application** to determine eligibility for free or reduced-price meals.\n\nFor more information about income eligibility, you may want to:\n- Visit **everettsd.org/food-nutrition-services**\n- Contact Food & Nutrition Services at **foodservices@everettsd.org**\n- Call **425-385-4380**"
     },
     {
       "id": 19,
@@ -319,7 +319,7 @@
         "online": true,
         "money": true
       },
-      "answer": "Yes! You can add money to your child's lunch account online through two options:\n\n1. **Payments Online** \u2013 A web service where you can make payments for school purchases. You log in using your student's **district-assigned ID number** as the username and their **last name in UPPERCASE** as the password.\n\n2. **MySchoolBucks** \u2013 A platform where you can securely pay for student meals, **set up automatic payments**, and track balances and purchases. It also has a **free mobile app** (available for both Android and Apple devices) that allows you to view balances, make payments, monitor cafeteria purchase history, and receive low balance notifications.\n\nCurrently, there are **no convenience fees** for purchases made online."
+      "answer": "Yes! You have **two online options** to add money to your child's lunch account:\n\n1. **Payments Online** \u2013 Log in using your student's district-assigned ID number as the username and their last name (in UPPERCASE) as the password. There are currently no convenience fees for online purchases.\n\n2. **MySchoolBucks** \u2013 This platform allows you to securely add funds, set up **automatic payments**, and track balances and purchases. It is also available as a **free mobile app** for both Android and Apple devices, where you can:\n   - View balances\n   - Make payments\n   - Monitor cafeteria purchase history\n   - Transfer funds between siblings\n   - Receive low balance notifications\n\nYou can also add money **in person** at the school using **cash or check** (made payable to the school name or Everett Public Schools)."
     },
     {
       "id": 20,
@@ -331,19 +331,19 @@
         "negative balance": true,
         "lunch account": true
       },
-      "answer": "Based on the information provided in the context, **there is no specific information about what happens if a child's lunch account has a negative balance**.\n\nThe context does mention that you can:\n- **Add money** to your child's account online or at school\n- **Request a refund** for unused funds using a form\n\nFor a direct answer to your question, I'd recommend contacting the **Food & Nutrition Department**:\n- \ud83d\udce7 **Email:** foodservices@everettsd.org\n- \ud83d\udcde **Phone:** 425-385-4380"
+      "answer": "Based on the information provided in the context, **there is no specific information about what happens when a child's lunch account has a negative balance**.\n\nThe context does mention that you can:\n- **Add money** to your child's account online or at school\n- **Request a refund** for unused funds using a refund form\n\nFor a direct answer to your question, I'd recommend contacting the **Food & Nutrition Department**:\n- \ud83d\udce7 **Email:** foodservices@everettsd.org\n- \ud83d\udccd **Address:** 3900 Broadway, Everett, WA 98201"
     },
     {
       "id": 21,
       "category": "food_nutrition",
       "question": "Is breakfast served at school and how much does it cost?",
       "source_page": "food_nutrition",
-      "passed": false,
+      "passed": true,
       "keywords_found": {
         "breakfast": true,
-        "cost": false
+        "cost": true
       },
-      "answer": "Based on the context provided, I can confirm that **breakfast is served every day at all schools** in Everett Public Schools, with approximately **3,000 breakfasts served daily**.\n\nHowever, the context does **not include specific pricing information** for breakfast. The context does mention that meal prices can be found on the **Meal Prices & Payment** section of the district website, and that you can also add money to your child's account online or at school.\n\nFor specific breakfast pricing, I'd recommend visiting the Food & Nutrition Services page at **everettsd.org** or contacting them at:\n- \ud83d\udce7 **foodservices@everettsd.org**\n- \ud83d\udccd **3900 Broadway, Everett, WA 98201**\n\n*Note: Families who qualify for free or reduced-price meals may be eligible through the **Child Nutrition Eligibility and Education Benefit (CNEEB)** application.*"
+      "answer": "Based on the context provided, I can confirm that **breakfast is served every day at all schools** in Everett Public Schools. The district serves approximately **3,000 breakfasts daily**.\n\nHowever, the specific **cost of breakfast is not listed** in the provided context. For meal pricing details, the context indicates you can visit the **Meal Prices & Payment** section on the district website or contact:\n\n- \ud83d\udccd Food & Nutrition Services, 3900 Broadway, Everett, WA 98201\n- \ud83d\udce7 foodservices@everettsd.org\n- \ud83d\udcde 425-385-4380\n\nAdditionally, families who qualify for **free or reduced-price meals** may be eligible through the **Child Nutrition Eligibility and Education Benefit (CNEEB) application**."
     },
     {
       "id": 22,
@@ -355,7 +355,7 @@
         "vegetarian": true,
         "lunch menu": false
       },
-      "answer": "Based on the information provided, **yes, vegetarian meals are offered every day** at Everett Public Schools. In fact, because vegetarian options are available daily, a special dietary accommodation request is **not required** for students who prefer vegetarian meals."
+      "answer": "Yes, based on the information provided, **vegetarian meals are offered every day** at Everett Public Schools. This is specifically mentioned in the context of special dietary needs, noting that because vegetarian meals are already available daily, no special accommodation request is needed for this dietary preference."
     },
     {
       "id": 23,
@@ -367,19 +367,19 @@
         "lunch menu": true,
         "view": true
       },
-      "answer": "Based on the information provided, you can view the lunch menu by visiting the **Everett Public Schools Food & Nutrition Services** website at **everettsd.org/food-nutrition-services**.\n\nThe context states that you can:\n- **Explore daily breakfast and lunch menus for each school**\n- The menus are **updated regularly** so families can plan ahead\n- The menu can also be **filtered to identify allergens** for specific food items\n\nHowever, the context does not provide more specific step-by-step instructions on how to navigate the menu tool beyond visiting the website.\n\nIf you need additional help, you can contact the Food & Nutrition Department at:\n- \ud83d\udce7 **foodservices@everettsd.org**\n- \ud83d\udcde **425-385-4380**"
+      "answer": "Based on the information provided, you can **view the lunch menu on the Everett Public Schools website**. Here's what the context tells us:\n\n- **Daily breakfast and lunch menus are available for each school** on the Food & Nutrition Services page at **everettsd.org/food-nutrition-services**\n- Menus are **updated regularly** so families can plan ahead\n- The menu can also be **filtered to identify allergens**, and you can view nutritional information by selecting specific food items\n\nHowever, the context does not provide step-by-step instructions on exactly how to navigate to this week's specific menu. If you need additional help, you can contact the **Food & Nutrition Department** directly:\n\n- \ud83d\udce7 **Email:** foodservices@everettsd.org\n- \ud83d\udcde **Phone:** 425-385-4380"
     },
     {
       "id": 24,
       "category": "food_nutrition",
       "question": "Does EPS offer summer meal programs?",
       "source_page": "food_nutrition",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
         "summer": true,
-        "meal programs": true
+        "meal programs": false
       },
-      "answer": "Yes, Everett Public Schools does offer summer meal programs. According to the Food & Nutrition Services information, they have a **Summer Food Service** program that provides **free or low-cost breakfast and lunch options** for students during the summer months."
+      "answer": "Yes, based on the information provided, Everett Public Schools does offer a **Summer Food Service** program. The context states that students can **\"enjoy nutritious meals even during the summer months\"** with **free or low-cost breakfast and lunch options available for students**.\n\nThe Summer Food Service program is listed as one of the district's nutrition programs, all of which are guided by USDA regulations."
     },
     {
       "id": 25,
@@ -391,7 +391,7 @@
         "food allergy": false,
         "cafeteria": false
       },
-      "answer": "## Food Allergies at Everett Public Schools\n\nHere's what you need to know about how the district handles food allergies:\n\n---\n\n### \ud83d\udccb Requesting Special Meal Accommodations\nIf your child plans to eat school meals **and** has a **medically prescribed dietary need** requiring menu modifications, you must:\n1. Complete the **\"Request for Special Dietary Accommodations\"** form (available on the Food & Nutrition Services page)\n2. Have the form **signed by a state-recognized medical provider**\n3. Return the completed form to the **Food & Nutrition Department or your school nurse**\n\n> **Note:** Accommodations are **not needed** for soy milk, fish/seafood allergies, treenut or peanut allergies (since these don't require menu modification). Vegetarian meals are offered daily.\n\n---\n\n### \ud83d\udd0d Allergen Information\n- The **online menu can be filtered** to identify allergens\n- The **top 9 allergens** are flagged: **soy, wheat, milk, peanut, treenut, egg, fish, shellfish, and sesame**\n- Allergen info comes from manufacturer labels and **may change without notice**\n\n---\n\n### \u26a0\ufe0f Important Reminder\nThe district notes that **the safest meals are those brought from home.**\n\n---\n\n### \ud83d\udcde Contact\n- **Email:** foodservices@everettsd.org\n- **Phone:** 425-385-4380"
+      "answer": "## Food Allergies at Everett Public Schools\n\nHere's what you need to know about how the district handles food allergies:\n\n### Special Meal Accommodations\nIf your child plans to eat school meals **and** has a medically prescribed dietary need requiring menu modification, you'll need to:\n1. Complete the **\"Request for Special Dietary Accommodations\"** form (available on the Food & Nutrition Services page)\n2. Have the form **signed by a state-recognized medical provider**\n3. Return the completed form to the **Food & Nutrition Department or your school nurse**\n\n> **Note:** Accommodation requests are **not needed** for soy milk, fish/seafood allergies, treenut or peanut allergies (since these don't require menu modification), or vegetarian meals \u2014 these options are already available daily.\n\n### Allergen Information\nThe district tracks the **top 9 allergens**: soy, wheat, milk, peanut, treenut, egg, fish, shellfish, and sesame. You can filter the online menu to identify allergens for specific food items.\n\n### Important Reminder\nPlease include **all allergies on your child's annual health history form**.\n\n### Contact Information\n- \ud83d\udce7 **Email:** foodservices@everettsd.org\n- \ud83d\udcde **Phone:** 425-385-4380\n\nThe district notes that **the safest meals are those brought from home**."
     },
     {
       "id": 26,
@@ -403,7 +403,7 @@
         "enroll": true,
         "Everett Public Schools": true
       },
-      "answer": "## Enrolling Your Child in Everett Public Schools\n\nHere's a step-by-step overview of the enrollment process:\n\n### Step 1: Find Your School\nStudents are assigned to a school based on their **primary residence address**. Use the **\"Find My School & Route\"** tool on the enrollment page to locate your neighborhood school.\n\n### Step 2: Gather Your Documents\nHave the following ready to upload:\n- **Proof of Address** (e.g., utility bill dated within the last 6 months, showing parent/guardian name and address)\n- **Proof of Age** *(required for Kindergarten or 1st grade new to US schools)*\n- **Certificate of Immunization Status** (from WA MyIR, WAIIS, or signed by a physician)\n- **Other documents** as needed (custody documents, report cards, transcripts, etc.)\n\n### Step 3: Complete Online Registration\n- **Returning families:** Log in to your existing **ParentVUE account** and select \"Enrollment for New Students\"\n- **New families:** Click **\"Create a New Account,\"** answer the new family questions, and follow the emailed link to complete registration\n\n> The online process takes approximately **30 minutes** and can be completed on any computer or mobile device.\n\nIf you don't have documents ready, you can still complete enrollment online and bring documents to the school later."
+      "answer": "## Enrolling Your Child in Everett Public Schools\n\nHere's a step-by-step overview of the enrollment process:\n\n---\n\n### Step 1: Find Your School\nStudents are assigned to a school based on their **primary residence address**. Use the **\"Find My School & Route\"** tool on the enrollment page to locate your neighborhood school.\n\n---\n\n### Step 2: Gather Your Documents\nHave the following ready to upload:\n- \ud83d\udcc4 **Proof of Address** (e.g., utility bill, homeowner's policy \u2014 must show parent/guardian name, address, and be dated within the last 6 months)\n- \ud83c\udf82 **Proof of Age** (required for Kindergarten or 1st grade new to US schools)\n- \ud83d\udc89 **Certificate of Immunization Status** (from WA MyIR, WAIIS, or signed by a physician)\n- \ud83d\udccb **Other documents** as needed (custody papers, medical orders, transcripts, etc.)\n\n---\n\n### Step 3: Complete Online Registration\n- **Returning families:** Log in to your existing **ParentVUE account** and select \"Enrollment for New Students\"\n- **New families:** Click **\"Create a New Account,\"** enter your name and email, then follow the link sent to your email\n\nThe process takes approximately **30 minutes** and can be done on any computer or mobile device.\n\n---\n\n> \ud83d\udca1 **Don't have documents yet?** You can still complete the online enrollment and bring your documents to the school registrar later."
     },
     {
       "id": 27,
@@ -416,7 +416,7 @@
         "enroll": true,
         "student": true
       },
-      "answer": "## Documents Needed to Enroll a New Student\n\nBased on the Everett Public Schools enrollment information, you will need the following documents:\n\n### 1. \ud83d\udcc4 Proof of Address\n- A current utility bill, homeowner's policy, or similar document\n- Must show the **parent/guardian's name and address**\n- Must be **dated within the last 6 months**\n\n### 2. \ud83c\udf82 Proof of Age\n*(Required for Kindergarten or Grade 1 students not previously enrolled in a US school)*\n- A religious, hospital, or physician's certificate showing date of birth\n- Previously verified school records\n- An affidavit from a parent\n- An entry in a family Bible\n- Or any other documents permitted by law\n\n### 3. \ud83d\udc89 Certificate of Immunization Status\nMust be one of the following:\n- Printed from **WA MyIR**\n- A **WAIIS Certificate of Immunization Status (CIS)**\n- A copy **signed by a physician**\n\n### 4. \ud83d\udccb Other Documents *(as applicable)*\nMay include custody and legal documents, medication orders, prior report cards, withdrawal forms, or unofficial transcripts.\n\n> **Don't have your documents yet?** You can still complete the online enrollment and bring your documents to the enrolling school registrar later, or email photos to the registrar."
+      "answer": "## Documents Needed for Enrollment\n\nBased on the Everett Public Schools enrollment information, you will need the following documents:\n\n### 1. \ud83d\udccd Proof of Address\n- A current utility bill, homeowner's policy, or similar document\n- Must show the **parent/guardian's name and address**\n- Must be **dated within the last 6 months**\n\n### 2. \ud83c\udf82 Proof of Age\n*(Required for Kindergarten or Grade 1 students not previously enrolled in a US school)*\n- Religious, hospital, or physician's certificate showing date of birth\n- Previously verified school records\n- An affidavit from a parent\n- An entry in a family Bible\n- Or any other documents permitted by law\n\n### 3. \ud83d\udc89 Certificate of Immunization Status\nMust be one of the following:\n- Printed from **WA MyIR**\n- A **WAIIS Certificate of Immunization Status (CIS)**\n- A copy **signed by a physician**\n\n### 4. \ud83d\udcc4 Other Documents *(as applicable)*\n- Custody and legal documents\n- Medication orders\n- Prior report cards\n- Withdrawal forms\n- Unofficial transcripts\n\n> **Don't have your documents yet?** You can still complete the online enrollment and bring your documents to the enrolling school registrar later, or email photos directly to the registrar."
     },
     {
       "id": 28,
@@ -428,7 +428,7 @@
         "online": true,
         "enrollment portal": false
       },
-      "answer": "Yes! Everett Public Schools has an **online enrollment system** that you can use to enroll your child. Here are some key details:\n\n- You can use **any computer or mobile device** to complete the process\n- It takes approximately **30 minutes** to complete\n- The system allows you to **submit forms, upload documents, and track your progress** \u2014 all in one place\n\n**To get started, there are two paths depending on your situation:**\n\n1. **Returning/Previously Enrolled Families** \u2013 Log in using your existing **ParentVUE account** and select the \"Enrollment for New Students\" icon\n2. **New Families** \u2013 Click \"Create a New Account,\" answer the new family questions, and enter your name and email address. You will then receive a welcome email with a link to complete account creation. Once logged in, select the \"Enrollment for New Students\" icon\n\nFor more information, you can visit: https://www.everettsd.org/general-enrollment"
+      "answer": "Yes! Everett Public Schools has an **online enrollment system** that you can use to enroll your child. Here are some key details:\n\n- You can use **any computer or mobile device** to complete the process\n- It takes about **30 minutes** to complete\n- The system allows you to **submit forms, upload documents, and track your progress** \u2014 all in one place\n\n**To get started, there are two paths depending on your situation:**\n\n1. **Returning/Previously Enrolled Families** \u2013 Log in using your existing **ParentVUE account** and select the \"Enrollment for New Students\" icon\n2. **New Families** \u2013 Click \"Create a New Account,\" answer the new family questions, and enter your name and email address. You will receive a welcome email with a link to complete account creation. Once logged in, select the \"Enrollment for New Students\" icon\n\nFor more information, you can visit: [everettsd.org/general-enrollment](https://www.everettsd.org/general-enrollment)"
     },
     {
       "id": 29,
@@ -441,7 +441,7 @@
         "enroll": true,
         "school year": true
       },
-      "answer": "Based on the information provided in the context, there is **no specific enrollment deadline** mentioned for the upcoming school year.\n\nThe only deadlines referenced in the context are related to **First Grade Early Entrance** requests, which must be submitted by **June 30**.\n\nFor more specific enrollment deadline information, I'd recommend visiting **everettsd.org/general-enrollment** or contacting the **Community Resource Center** directly."
+      "answer": "Based on the context provided, there is **no specific deadline mentioned for general enrollment** for the upcoming school year.\n\nThe only enrollment-related deadline mentioned in the context is for the **First Grade Early Entrance Waiver**, which has a **June 30** deadline for submitting the required forms and documentation.\n\nFor more specific enrollment deadline information, I'd recommend visiting the Everett Public Schools website at **everettsd.org/general-enrollment** or contacting the district directly."
     },
     {
       "id": 30,
@@ -454,7 +454,7 @@
         "another district": true,
         "enroll": true
       },
-      "answer": "## Enrolling a Student Transferring from Another District\n\nBased on the information available, the enrollment process for a transfer student follows the same **Online Enrollment system** as other new students. Here are the key steps:\n\n### Steps to Enroll:\n1. **Find Your School** \u2013 Use the \"Find My School & Route\" tool to locate your neighborhood school based on your home address\n2. **Gather Required Documents**, including:\n   - \u2705 **Proof of Address** (utility bill or similar, dated within last 6 months)\n   - \u2705 **Certificate of Immunization Status** (from WA MyIR or signed by a physician)\n   - \u2705 **Other documents** such as prior report cards, withdrawal forms, and unofficial transcripts\n3. **Complete Online Registration** \u2013 As a **new family**, click \"Create a New Account\" to begin\n\n### Regarding School Records:\n- Everett Public Schools will make student records **available to the enrolling school within two (2) school days** from your previous district\n- Your previous district is required to transfer records regardless of any outstanding fees or fines\n\n### Need Help?\nFor enrollment-related questions, it is recommended to **reach out directly to your neighborhood school**.\n\n> \ud83d\udccc You can find school contact information at [everettsd.org/general-enrollment](https://www.everettsd.org/general-enrollment)"
+      "answer": "## Enrolling a Student Transferring from Another District\n\nBased on the available information, the enrollment process for a student transferring from another district follows the **same general online enrollment steps**:\n\n### Steps to Get Started:\n1. **Find your neighborhood school** using the \"Find My School & Route\" tool based on your home address\n2. **Gather your required documents**, which may include:\n   - \u2705 Proof of Address (utility bill, homeowner's policy, etc. \u2014 dated within last 6 months)\n   - \u2705 Certificate of Immunization Status (from WA MyIR or signed by a physician)\n   - \u2705 Other relevant documents such as **prior report cards, withdrawal forms, and unofficial transcripts**\n3. **Complete the Online Registration Form** at everettsd.org/general-enrollment\n   - If **new to Everett Public Schools**, create a new account\n   - If you've **previously enrolled** in EPS, log into your existing ParentVUE account\n\n### Good to Know:\n- The previous district is required to transfer student records to the enrolling school **within 2 school days**\n- The online process takes approximately **30 minutes**\n\nFor more specific guidance on transfer enrollments, it is recommended to **contact your neighborhood school directly** using the Schools Contact Information provided on the enrollment page."
     },
     {
       "id": 31,
@@ -478,7 +478,7 @@
         "proof of residency": true,
         "enroll": true
       },
-      "answer": "## Proof of Residency for Enrollment\n\nYes, **proof of address is required** to enroll your child in Everett Public Schools.\n\n### Acceptable Documents Include:\n- Current utility bill\n- Homeowner's policy\n- Other similar documents\n\n### Important Requirements:\n- The document must show the **parent/guardian's name and address**\n- Documents must be **dated within the last 6 months**\n\n### How to Submit:\nYou can either:\n1. **Upload** a scanned or photographed copy during online registration, or\n2. **Bring it in person** to the school office if you don't have an electronic copy\n\nIf you don't have your documents ready yet, you can still complete the online enrollment and bring your documents to the school registrar later.\n\nFor further assistance, you can reach out directly to your enrolling school via the **School Enrollment Contacts page**."
+      "answer": "## Proof of Residency for Enrollment\n\nYes, **proof of address is required** to enroll your child in Everett Public Schools.\n\n### Acceptable Documents Include:\n- Current **utility bill**\n- **Homeowner's policy**\n- Other similar documents\n\n### Requirements:\n- The document must show the **parent/guardian's name and address**\n- Documents must be **dated within the last 6 months**\n\nYou can upload scanned or photographed copies of your proof of address during online registration. If you don't have electronic copies, you can still register online, but you will need to **bring your documents to the school** to complete your enrollment submission.\n\nFor additional questions, you can reach out directly to your neighborhood school. You can find school contact information at [everettsd.org/general-enrollment](https://www.everettsd.org/general-enrollment)."
     },
     {
       "id": 33,
@@ -491,7 +491,7 @@
         "address": true,
         "enroll": true
       },
-      "answer": "Based on the information provided in the context, **there is no specific guidance about how to update your address after enrolling**.\n\nFor assistance with this question, I would recommend:\n- **Contacting your neighborhood school directly**, as the context does suggest reaching out to schools for enrollment-related inquiries.\n- You can find school contact information on the **Schools Contact Information** page referenced on the Everett Public Schools enrollment website at **everettsd.org/general-enrollment**."
+      "answer": "Based on the information provided in the context, **there is no specific information about how to update your address after enrolling**.\n\nFor guidance on this topic, I would recommend:\n- **Contacting your neighborhood school directly**, as the context does suggest reaching out to schools for enrollment-related inquiries.\n- Visiting the **Schools Contact Information** page on the Everett Public Schools website at **everettsd.org/general-enrollment**.\n\nA school registrar should be able to assist you with any updates to your enrollment information."
     },
     {
       "id": 34,
@@ -503,20 +503,20 @@
         "bus route": true,
         "find": true
       },
-      "answer": "## Finding Your Child's Bus Route\n\nBased on the information available, you can find your child's bus route using these resources:\n\n1. **Find My School & Route Tool** \u2013 Everett Public Schools provides a **\"Find My School & Route\"** link on their website to help you locate your child's designated bus route based on your home address.\n\n2. **2025-26 Bus Routes by School** \u2013 Routes are also listed by school on the transportation page at **everettsd.org/transportation**.\n\n3. **The My Stop App** \u2013 You can use the **My Stop app** to:\n   - Track your child's school bus in **real time**\n   - Get **estimated arrival times**\n   - Receive **updates on delays or route changes**\n\nIf you need additional assistance, you can contact the **Durham School Services Customer Service Center**:\n- \ud83d\udccd 1304 80th St SW, Everett, WA 98203\n- \ud83d\udd50 Monday \u2013 Friday, 5:30 AM to 5:30 PM"
+      "answer": "## Finding Your Child's Bus Route\n\nBased on the information available, you can find your child's bus route by using the **\"Find My School & Route\"** tool on the Everett Public Schools website.\n\nThis tool is referenced on both the Transportation and Enrollment pages at **everettsd.org**.\n\nAdditionally, you can:\n- View **2025-26 Bus Routes by School** on the Transportation page\n- Use the **My Stop app** to track your child's bus in real time, which also provides:\n  - Estimated arrival times\n  - Updates on delays or route changes\n\nIf you need further assistance, you can contact Durham School Services' Customer Service Center:\n- \ud83d\udccd **1304 80th St SW, Everett, WA 98203**\n- \ud83d\udd50 **Monday \u2013 Friday, 5:30 AM to 5:30 PM**"
     },
     {
       "id": 35,
       "category": "transportation",
       "question": "What time does the bus arrive at my stop?",
       "source_page": "transportation",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
         "bus": true,
-        "arrive": true,
+        "arrive": false,
         "stop": true
       },
-      "answer": "Based on the information available in the context, I **cannot tell you the specific arrival time** for your bus stop. The context does not include individual stop times or schedules.\n\nHowever, here are some helpful resources mentioned that can help you find that information:\n\n- **The My Stop app** \u2013 lets families track their child's school bus in real time and provides estimated arrival times and updates.\n- **2025-26 Find My School & Route / Bus Routes by School** \u2013 available on the Everett Public Schools website at **everettsd.org/transportation**.\n- You can also contact **Durham School Services Customer Service Center** at:\n - \ud83d\udccd 1304 80th St SW, Everett, WA 98203\n - \ud83d\udd50 Monday\u2013Friday, 5:30 AM to 5:30 PM\n - \ud83d\udce7 wnoftz@durhamschoolservices.com\n\nAlso, remember that **students should arrive at their bus stop at least 5 minutes before the scheduled bus arrival time**."
+      "answer": "Based on the information provided, I'm unable to give you the specific arrival time for your bus stop. However, the context does mention a helpful tool that can assist you with this:\n\n**The My Stop app** lets families track their child's school bus in real time and provides **estimated arrival times** and updates about delays or route changes.\n\nYou can also find route information through the **2025-26 Find My School & Route** and **2025-26 Bus Routes by School** resources on the Everett Public Schools website.\n\nIf you need further assistance, you can contact Durham School Services' Customer Service Center:\n- \ud83d\udccd 1304 80th St SW, Everett, WA 98203\n- \ud83d\udd50 Monday\u2013Friday, 5:30 AM to 5:30 PM"
     },
     {
       "id": 36,
@@ -529,7 +529,7 @@
         "change": true,
         "request": true
       },
-      "answer": "## Requesting a Bus Stop Change\n\nBased on the available information, if you want your child to ride a bus to an address **other than your primary home address**, you would need to complete a **Request for Transportation Change** form.\n\nThese forms are available in both **English and Spanish** for the **2025-26** and **2026-27** school years on the Everett Public Schools transportation page at **everettsd.org/transportation**.\n\n---\n\nFor further assistance, you can contact Durham School Services directly:\n\n- \ud83d\udccd **1304 80th St SW, Everett, WA 98203**\n- \ud83d\udd50 **Monday \u2013 Friday, 5:30 AM to 5:30 PM**\n\n> *Note: The context does not provide specific step-by-step instructions for submitting the form, so I'd recommend visiting the transportation page or contacting Durham School Services directly for guidance on next steps.*"
+      "answer": "## Requesting a Bus Stop Change\n\nBased on the available information, if you want your child to ride a bus to an address **other than your primary home address**, you can submit a **Request for Transportation Change** form.\n\nThe following versions are available:\n\n- **2025-26 Request for Transportation Change** (English and Spanish)\n- **2026-27 Request for Transportation Change** (English and Spanish)\n\nThese forms can be found on the Everett Public Schools Transportation page at **everettsd.org/transportation**.\n\n---\n\nFor additional assistance, you can contact Durham School Services' Customer Service Center:\n- \ud83d\udccd **1304 80th St SW, Everett, WA 98203**\n- \ud83d\udd50 **Monday \u2013 Friday, 5:30 AM to 5:30 PM**"
     },
     {
       "id": 37,
@@ -541,7 +541,7 @@
         "transportation": true,
         "close to school": false
       },
-      "answer": "Based on the information provided, **students who live within a half-mile walking distance from school are generally not eligible for bus transportation.**\n\nSpecifically, the context states:\n\n> *\"Kindergarten through 12th-grade students who live **more than a half-mile walking distance** from school can ride a bus.\"*\n\nHowever, **exceptions may be made** for students who live in areas where walking conditions are considered hazardous. These eligibility decisions and exceptions are guided by the **Washington State Department of Transportation's School Walk and Bike Routes** guidelines."
+      "answer": "Based on the information provided, **students who live within a half-mile walking distance from school are generally not eligible for bus transportation**.\n\nSpecifically, the context states:\n\n> *\"Kindergarten through 12th-grade students who live **more than a half-mile walking distance** from school can ride a bus.\"*\n\nHowever, **exceptions may be made** for students who live in areas where walking conditions are considered hazardous. These eligibility decisions and exceptions are guided by the **Washington State Department of Transportation's School Walk and Bike Routes** guidelines."
     },
     {
       "id": 38,
@@ -553,7 +553,7 @@
         "misses the bus": true,
         "process": true
       },
-      "answer": "Based on the information provided in the context, **there is no specific process outlined for what to do if a child misses the bus**.\n\nHowever, here are some relevant contacts that may be able to help you:\n\n- **Durham School Services Customer Service Center**\n - \ud83d\udccd 1304 80th St SW, Everett, WA 98203\n - \ud83d\udd50 Hours: 5:30 AM to 5:30 PM, Monday \u2013 Friday\n\nYou could also reach out to Durham Transportation Staff:\n- **Operations Supervisor:** wnoftz@durhamschoolservices.com\n- **Operations Supervisor:** tfinicle@durhamschoolservices.com\n- **Safety & Training Supervisor:** mhardoby@durhamschoolservices.com\n\nFor more specific guidance on this situation, I'd recommend contacting Durham School Services directly or reaching out to your child's school."
+      "answer": "Based on the information provided in the context, **there is no specific process outlined for what to do if a child misses the bus**.\n\nFor assistance with this question, I would recommend contacting:\n\n- **Durham School Services Customer Service Center**\n - \ud83d\udccd 1304 80th St SW, Everett, WA 98203\n - \ud83d\udd50 Hours: 5:30 AM to 5:30 PM, Monday \u2013 Friday\n\nYou could also reach out to Transportation Staff directly:\n- **Operations Supervisor:** wnoftz@durhamschoolservices.com\n- **Operations Supervisor:** tfinicle@durhamschoolservices.com\n- **Safety & Training Supervisor:** mhardoby@durhamschoolservices.com\n\nThey would be best equipped to answer this question directly."
     },
     {
       "id": 39,
@@ -566,7 +566,7 @@
         "bus": true,
         "tracking": true
       },
-      "answer": "Based on the information provided in the context, **buses are not directly mentioned as having GPS tracking**. However, the context does mention the **My Stop app**, which:\n\n- Lets families **track their child's school bus in real time**\n- Provides **estimated arrival times and updates**\n- Helps parents stay informed about **delays or route changes**\n\nThe context does not specifically explain the technical details of how the tracking works or whether the buses themselves are equipped with GPS devices."
+      "answer": "Based on the information provided in the context, **buses are not explicitly described as having GPS tracking**. However, the context does mention the **My Stop app**, which:\n\n- Lets families **track their child's school bus in real time**\n- Provides **estimated arrival times and updates**\n- Helps parents stay informed about **delays or route changes**\n\nThe context does not specifically explain the technology behind the app or confirm whether the buses themselves are equipped with GPS devices."
     },
     {
       "id": 40,
@@ -579,7 +579,7 @@
         "issue": true,
         "complaint": true
       },
-      "answer": "## Reporting a Transportation Issue or Complaint\n\nBased on the handbook information available, here is what I can tell you about the complaint process that would apply to transportation issues:\n\n### Filing a Complaint\nA complaint may be filed in the following ways:\n- **Mail**\n- **Fax**\n- **Email**\n- **Hand delivery**\n\nComplaints can be submitted to **any district or school administrator** or to the **compliance officer**.\n\n### Key Contacts\n- **Title IX/Civil Rights Compliance Officer:** sbryant@everettsd.org\n- **Assistant Superintendent of Human Resources:** cgolden@everettsd.org\n\n### Important Notes\n- You may first bring an **informal (oral) complaint** to your building principal/designee, who will schedule a meeting to discuss your concerns\n- A **formal complaint must be in writing** and describe the specific acts, conditions, or circumstances involved\n- Formal complaints must be filed **within one (1) year** of the occurrence\n\n---\n\n> \u26a0\ufe0f **Please Note:** The context provided does not include specific details about a dedicated transportation complaint process. For the most accurate guidance, I recommend contacting your **school's main office or principal directly**, as they can direct your concern appropriately."
+      "answer": "## Reporting a Transportation Issue or Complaint\n\nBased on the handbook information, here is what applies to **transportation-related concerns**:\n\n### Filing a Complaint\nA complaint may be filed in the following ways:\n- **Mail**\n- **Fax**\n- **Email**\n- **Hand delivery**\n\nComplaints can be submitted to **any district or school administrator** or to the **compliance officer**.\n\n### Key Contacts\n- **Title IX/Civil Rights Compliance Officer:** sbryant@everettsd.org\n- **Assistant Superintendent of Human Resources:** cgolden@everettsd.org\n\n### Additional Notes\n- Regarding **bus conduct issues specifically**, the handbook states that denial of bus riding privileges is handled by the **principal or designee**\n- Students and families may also bring an **informal (oral) complaint** to the district, in which case the building principal/designee will schedule a meeting to discuss the concern\n\n---\n\n> \u26a0\ufe0f *The handbook does not provide a specific dedicated process for general transportation issues (such as route or scheduling concerns). For more detailed guidance, I recommend contacting your school's main office or the district directly.*"
     },
     {
       "id": 41,
@@ -591,7 +591,7 @@
         "transportation": true,
         "field trips": true
       },
-      "answer": "Based on the context provided, the Transportation Department does provide buses for **vocational education, athletic events, and extracurricular trips**, but the context does not specifically mention \"field trips\" by name.\n\nWhat the context does clarify regarding off-campus trips is that **students are required to use district transportation when it is provided**, and students transported to events on district transportation are expected to return on district transportation as well.\n\nFor more specific information about field trip transportation, I'd recommend contacting the Transportation Department directly."
+      "answer": "Based on the context provided, Everett Public Schools' Transportation Department does provide buses for some off-campus activities. Specifically, the context states that the Transportation Department **\"Provides buses for vocational education, athletic events, and extracurricular trips.\"**\n\nHowever, the context does not specifically mention \"field trips\" by name. If you need more detailed information about field trip transportation, I'd recommend contacting the Transportation Department directly for clarification."
     },
     {
       "id": 42,
@@ -604,7 +604,7 @@
         "classes": true,
         "high schools": true
       },
-      "answer": "## AP Classes Offered at Everett High Schools\n\nBased on the course catalog, the following AP courses are offered within Everett Public Schools' high school programs (which include **Cascade High School**, **Everett High School**, and **Henry M. Jackson High School**):\n\n### Mathematics\n- AP Calculus AB\n- AP Calculus BC\n- AP Computer Science A\n- AP Computer Science Principles\n- AP Statistics\n\n### English Language Arts & Related\n- AP African American Studies\n- AP English Language and Composition\n- AP English Literature and Composition\n- AP Human Geography\n- AP Macroeconomics\n- AP Microeconomics\n- AP Psychology\n- AP Research\n- AP Seminar\n- AP United States Government and Politics\n- AP United States History\n- AP World History\n\n### Science\n- AP Environmental Science\n- AP Biology\n- AP Chemistry\n- AP Physics 1\n- AP Physics 2\n- AP Physics C: Electricity and Magnetism\n\n### Visual and Performing Arts\n- AP Studio Art\n- AP Music Theory\n\n> \u26a0\ufe0f **Please note:** Course availability may vary by high school and school year. Students should confirm current offerings with their **high school counselor**."
+      "answer": "## AP Classes Offered at Everett Public Schools High Schools\n\nBased on the course catalog, the following AP courses are offered across Everett Public Schools high schools (Cascade High School, Everett High School, and Henry M. Jackson High School):\n\n### Mathematics\n- AP Calculus AB\n- AP Calculus BC\n- AP Computer Science A\n- AP Computer Science Principles\n- AP Statistics\n\n### English Language Arts\n- AP English Language and Composition\n- AP English Literature and Composition\n- AP African American Studies\n- AP Seminar\n- AP Research\n\n### Social Studies\n- AP Human Geography\n- AP Macroeconomics\n- AP Microeconomics\n- AP Psychology\n- AP United States Government and Politics\n- AP United States History\n- AP World History\n- AP Geography\n\n### Science\n- AP Environmental Science\n- AP Biology\n- AP Chemistry\n- AP Physics 1\n- AP Physics 2\n- AP Physics C: Electricity and Magnetism\n\n### Visual and Performing Arts\n- AP Studio Art\n- AP Music Theory\n\n> \u26a0\ufe0f **Please note:** Course availability may vary by high school and school year. Students should confirm current offerings with their high school counselor."
     },
     {
       "id": 43,
@@ -616,7 +616,7 @@
         "IB": true,
         "program": true
       },
-      "answer": "Yes, Everett Public Schools (EPS) does offer an **IB (International Baccalaureate) program**. Specifically, they offer the **IB Diploma Programme**, which is described as a rigorous two-year pre-university program that develops globally minded students with strong critical thinking, writing, and problem-solving skills."
+      "answer": "Yes, Everett Public Schools offers an **International Baccalaureate (IB) program**. Here are the key details:\n\n- **Cascade High School** is currently a **candidate school** to become an IB World School, offering the **IB Diploma Programme** \u2014 a rigorous, two-year pre-university curriculum for **grades 11 and 12**.\n- Pending final authorization, Cascade plans to welcome its **first IB cohort in the 2027\u201328 school year**, with the **Class of 2029** being the first group of juniors to participate.\n- The program also includes **pre-IB coursework in grades 9\u201310** to help prepare students for the full diploma programme.\n- Students may pursue the **full IB Diploma** or take **individual IB courses** once authorized.\n\n> \u26a0\ufe0f *It's important to note that Cascade's candidate status gives no guarantee that full authorization will be granted.*\n\nFor more information, you can visit the **Everett Public Schools IB Webpage** at [everettsd.org](https://www.everettsd.org/academics)."
     },
     {
       "id": 44,
@@ -628,7 +628,7 @@
         "schedule change": true,
         "request": true
       },
-      "answer": "Based on the context provided from the Everett Public Schools handbook, **there is no information about the process for requesting a schedule change**.\n\nThe context only covers topics such as:\n- Discrimination complaints and civil rights procedures\n- Expulsion and suspension processes\n- Discipline appeal procedures\n- Use of physical restraint and isolation\n\nFor accurate information about schedule change requests, I'd recommend contacting **your school's main office or counseling department** directly."
+      "answer": "Based on the context provided from the Everett Public Schools handbook, **there is no information about the process for requesting a schedule change**.\n\nThe context only covers topics such as:\n- Discrimination complaints and civil rights procedures\n- Expulsion and suspension processes\n- Discipline appeal procedures\n- Physical restraint and isolation policies\n\nFor information about schedule changes, I'd recommend contacting your school's **counseling office or main office** directly, or visiting **everettsd.org** for more guidance."
     },
     {
       "id": 45,
@@ -640,7 +640,7 @@
         "dual credit": true,
         "Running Start": true
       },
-      "answer": "## Dual Credit and Running Start Options\n\nYes! Everett Public Schools offers several ways for students to earn college credit:\n\n### College in the High School\nStudents can earn **college credit from local community colleges** while taking courses at their own high school. Teachers of these courses must be qualified to become adjunct faculty at the local community college. Available Social Studies courses include:\n- United States History\n- Washington State History\n- United States Government\n\n### Advanced Placement (AP)\nAP courses prepare students to take the **AP exam**, and by successfully meeting standards, students **may earn college credit**. Social Studies AP courses offered include:\n- AP Human Geography\n- AP Macroeconomics\n- AP Microeconomics\n- AP Psychology\n- AP United States Government and Politics\n- AP United States History\n- AP World History\n\n### Running Start\nStudents who qualify may take **college courses at local community colleges** instead of attending high school courses.\n\n---\n\n\ud83d\udccc **Next Steps:** For more information about any of these options, students should **contact their high school counselor**. Students interested in AP courses can also visit the **AP Central Website** for additional details."
+      "answer": "## Dual Credit & Running Start Options\n\nBased on the context provided, here is what is mentioned about **dual credit options**:\n\n### CTE Dual Credit Program\nSeveral courses offer the opportunity to earn **college credit through the CTE Dual Credit program**, including:\n- Culinary/Food Preparation courses\n- Medical Terminology (CTE461)\n- Microsoft Office User Specialist (CTE225)\n- AP Computer Science Principles\n\n> *\"Students may have the option to earn college credit through the CTE Dual Credit program. See the Learning Options for Students section on page 17 for more information about the CTE Dual Credit.\"*\n\n### College in the High School (CiHS)\n- **Principles of Marketing** offers the option of earning college credit through **CiHS** (College in the High School program), referenced on page 16 of the catalog.\n\n---\n\n\u26a0\ufe0f **Important Note:** The context provided does **not include specific details about Running Start**. While dual credit options are clearly mentioned, for complete information about Running Start or the full details of dual credit programs, I'd recommend reviewing **pages 16\u201317 and 19** of the [2026-27 EPS High School Course Catalog](https://docushare.everett.k12.wa.us/docushare/dsweb/Get/Document-122713/EPS-HS%20Course%20Catalog%20Book%20Document%202026-27.pdf)."
     },
     {
       "id": 46,
@@ -649,10 +649,10 @@
       "source_page": "academics",
       "passed": false,
       "keywords_found": {
-        "foreign languages": false,
+        "foreign languages": true,
         "EPS schools": false
       },
-      "answer": "Based on the information provided, Everett Public Schools offers the following world languages **at the high school level**:\n\n- **Spanish**\n- **French**\n- **German**\n- **Chinese**\n\nAdditionally, the district offers a **Dual Language Spanish Immersion program** for K-5 students, which supports bilingualism and biliteracy in both English and Spanish.\n\nThe district also offers **world language testing for students in grades 7-12** to earn high school credit by demonstrating fluency in a language other than English."
+      "answer": "Based on the course catalog context provided, Everett Public Schools (EPS) offers the following foreign languages:\n\n- **Chinese** (Mandarin) - AP Chinese Language and Culture\n- **French** - French 1 through 4, and AP French Language & Culture\n- **German** - German 1 through 3 (at minimum, based on what is shown in the context)\n- **Spanish** - Spanish 1 through 4, AP Spanish Language & Culture, AP Spanish Literature & Culture, Spanish for Heritage Speakers 1 & 2, and Spanish through Film and Current Issues\n\nThese languages are generally offered at **CHS, EHS, and JHS**, with some variation by course."
     },
     {
       "id": 47,
@@ -665,7 +665,7 @@
         "online": true,
         "access": true
       },
-      "answer": "Based on the information provided in the context, **I don't have an answer to that question**. The context only covers enrollment-related topics such as how to register, required documents, school programs, and ParentVUE account setup for enrollment purposes.\n\nFor information about accessing your child's grades online, I'd recommend:\n- **Contacting your child's school directly** using the Schools Contact Information available on the Everett Public Schools website\n- Reaching out to your **neighborhood school's registrar** for further guidance"
+      "answer": "Based on the information provided in the context, **I don't have an answer to that question**. The context does not include details about how to access your child's grades online.\n\nFor assistance, I would recommend **contacting your child's school directly**. You can find school contact information on the [School Enrollment Contacts page](https://www.everettsd.org/general-enrollment)."
     },
     {
       "id": 48,
@@ -677,20 +677,20 @@
         "STEM": true,
         "programs": true
       },
-      "answer": "## STEM Programs at Everett Public Schools\n\nBased on the available information, here are the STEM-related programs and offerings at Everett Public Schools:\n\n### Science & Engineering\n- Everett Public Schools offers a **district-wide science and engineering program** supporting all grades and schools\n- Follows the **Next Generation Science Standards (NGSS)**, also known as Washington State Science and Learning Standards (WSSLS)\n- Standards cover key **scientific and engineering practices, concepts, and core ideas** to prepare students for college and future careers\n\n### Mathematics\n- **Illustrative Mathematics** is used for K-5 and middle school (grades 6-8)\n- High school math courses are also available\n- The program focuses on **coherent learning progressions**, real-world connections, and Common Core State Standards\n\n### Advanced Placement (AP) STEM Courses\nAvailable at the high school level:\n- AP Calculus AB & BC\n- AP Computer Science A & Principles\n- AP Statistics\n- AP Environmental Science\n- AP Biology\n- AP Chemistry\n- AP Physics 1, 2, and C: Electricity and Magnetism\n\n---\n\n*For more specific details about individual programs or course availability, students and families should contact their school counselor, as offerings may vary by school and school year.*"
+      "answer": "Based on the context provided, here is what is mentioned about STEM programs at Everett Public Schools:\n\n## Signature STEM Program\nSeveral courses are noted as being part of the **Signature STEM Program**, including:\n- **Nutrition and Wellness** (CTE157)\n- **Intro to Patient Care** (CTE419/420)\n- **Medical Terminology** (CTE461)\n\nThese courses are noted as available to all students, with transportation provided.\n\n## STEM-Related CTE Courses\nThe following courses are listed as offering **Science and Engineering credit**:\n- AP Computer Science Principles (CTE481/482)\n- AP Research: Science (CTE557/558)\n- Intro to Health Science Careers (CTE177/178)\n- Mechatronics I (CTE623/624)\n- Medical Terminology (CTE461)\n- Sports Medicine & Therapeutic Care I & II\n\n---\n\n> **Note:** The context references a **\"Signature STEM Program section on page 17\"** of the course catalog for more details, but that full section is not included in the provided context. For complete information, you may want to consult the [full course catalog](https://docushare.everett.k12.wa.us/docushare/dsweb/Get/Document-122713/EPS-HS%20Course%20Catalog%20Book%20Document%202026-27.pdf) directly."
     },
     {
       "id": 49,
       "category": "school_hours",
       "question": "What time does school start in the morning?",
       "source_page": "school_hours",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
         "school": true,
         "start": true,
-        "morning": true
+        "morning": false
       },
-      "answer": "Based on the context provided, I don't have specific information about the regular morning start times for Everett Public Schools. The context only mentions start times in relation to **late start/delay scenarios**, where buses pick up students **2 hours later than usual**.\n\nFor accurate school start times, I'd recommend:\n- Visiting **everettsd.org**\n- Calling **425-385-4000**"
+      "answer": "Based on the information provided in the context, I **cannot give you a specific start time** for schools. The context mentions that if there is no announcement about schedule changes, \"schools will be in session and start on time,\" but it does not specify what the regular start time is.\n\nFor accurate school start times, I'd recommend:\n- Visiting **everettsd.org**\n- Calling Everett Public Schools at **425-385-4000**"
     },
     {
       "id": 50,
@@ -703,7 +703,7 @@
         "end": true,
         "elementary": true
       },
-      "answer": "Based on the information provided in the context, I **cannot give you a specific end time** for elementary students. The context does not include the regular daily dismissal times for elementary schools.\n\nFor accurate dismissal time information, I'd recommend:\n- Visiting **everettsd.org**\n- Calling Everett Public Schools at **425-385-4000**\n- Contacting your child's specific elementary school directly"
+      "answer": "Based on the context provided, I don't have specific information about the regular dismissal time for elementary students in Everett Public Schools. The context only references dismissal times in relation to schedule changes (such as early releases or delays), but does not state the standard end-of-day time for elementary students.\n\nFor accurate dismissal time information, I'd recommend:\n- Visiting **everettsd.org**\n- Calling Everett Public Schools at **425-385-4000**"
     },
     {
       "id": 51,
@@ -715,7 +715,7 @@
         "school hours": true,
         "high school": true
       },
-      "answer": "Based on the information provided in the context, I **cannot answer** your question about regular high school hours. The context does not include specific daily school hours for high schools in Everett Public Schools.\n\nFor accurate high school schedule information, I'd recommend:\n- Visiting **everettsd.org**\n- Calling Everett Public Schools at **425-385-4000**"
+      "answer": "Based on the context provided, I don't have specific information about regular daily school hours for Everett Public Schools high schools. The context mentions some schedule-related details (such as 2-hour late starts and early releases), but does not include the standard daily start and end times for high schools.\n\nFor accurate high school hours, I'd recommend:\n- Visiting **everettsd.org**\n- Calling **425-385-4000**"
     },
     {
       "id": 52,
@@ -728,7 +728,7 @@
         "arrive": true,
         "tardy": true
       },
-      "answer": "Based on the handbook, students must **arrive before the published start time** for their school or class to avoid being marked tardy. The handbook states:\n\n> *\"Students are tardy if they arrive after the published start time or leave before the published end time for school or class.\"*\n\nFor the exact published start time for a specific school, you would need to check with your individual school, as that specific information is not included in this context."
+      "answer": "Based on the handbook, students should arrive **before the published start time** for school or class. The handbook states:\n\n> \"Students are tardy if they arrive after the published start time or leave before the published end time for school or class.\"\n\nFor the specific published start time at your school, you would need to check with your individual school, as the handbook does not list a specific time that applies to all schools."
     },
     {
       "id": 53,
@@ -740,20 +740,20 @@
         "school hours": false,
         "early release": true
       },
-      "answer": "Based on the context provided, on early release days, **all students are released 75 minutes early** from their regular schedule. This is referenced in the district calendar information.\n\nHowever, the context does not provide further specific details about early release day schedules beyond that. For more complete information, I'd recommend checking the district website at **everettsd.org** or calling **425-385-4000**."
+      "answer": "Based on the context provided, on early release days, **all students are released 75 minutes early** compared to the regular school schedule. This is referenced in the district calendar information.\n\nHowever, the context does not provide further specific details about early release day schedules beyond that. For the most up-to-date information, you may want to check the **district website at everettsd.org** or contact your school directly."
     },
     {
       "id": 54,
       "category": "school_hours",
       "question": "What time do middle schools start and end?",
       "source_page": "school_hours",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
-        "middle schools": true,
+        "middle schools": false,
         "start": true,
         "end": true
       },
-      "answer": "Based on the context provided, I **cannot answer** that question. The documents provided do not include specific start and end times for middle schools in Everett Public Schools.\n\nFor this information, I'd recommend:\n- Visiting **everettsd.org**\n- Calling Everett Public Schools at **425-385-4000**\n- Contacting your specific middle school directly"
+      "answer": "Based on the context provided, I **cannot answer** that question. The documents provided do not include information about middle school start and end times.\n\nFor accurate bell schedule information, I recommend:\n- Visiting **everettsd.org**\n- Contacting your specific middle school directly\n- Calling Everett Public Schools at **425-385-4000**"
     },
     {
       "id": 55,
@@ -765,7 +765,7 @@
         "safety concern": true,
         "report": true
       },
-      "answer": "## Reporting a Safety Concern at Everett Public Schools\n\nHere are the ways you can report a safety concern:\n\n### \ud83d\udea8 Emergency Situations\n**Call 911 immediately** if you are in immediate danger. SafeSchools Alert is **not monitored 24 hours a day**, so any in-progress or life safety event should go directly to 911.\n\n---\n\n### \ud83d\udce2 Non-Emergency Safety Concerns\nYou can report concerns about **bullying, harassment, drugs, vandalism, or other safety issues** through **SafeSchools Alert (Vector Alert)**. Tips can be submitted in the following ways:\n\n1. **Vector Alert App** \u2013 Available for Android or Apple smartphones\n   - Enter code **#1350** when prompted in the app\n2. Other convenient submission options are available through the platform\n\n> \u26a0\ufe0f Please note: Intentionally submitting a false tip is a **criminal offense**.\n\n---\n\n### \ud83d\udc99 Mental Health & Crisis Support\nIf you or someone you know is in crisis, help is available **24/7**:\n- **Call or text 988** to reach a trained crisis counselor (National Suicide Prevention Lifeline)\n\n---\n\nAll tips submitted are taken seriously and acted upon to help maintain a safe learning environment."
+      "answer": "## Reporting a Safety Concern at Everett Public Schools\n\nHere are the ways you can report a safety concern:\n\n### \ud83d\udea8 Emergency/Immediate Danger\n**Call 911** if you are in immediate danger or for any in-progress or life safety event.\n\n---\n\n### \ud83d\udcf1 Non-Emergency Safety Concerns\nUse **SafeSchools Alert (Vector Alert)** to report concerns about:\n- Bullying\n- Harassment\n- Drugs\n- Vandalism\n- Other safety issues\n\nYou can submit a tip **four ways**:\n1. **Vector Alert App** (Android or Apple) \u2014 enter code **#1350** when prompted\n2. All tips are reviewed promptly and taken seriously\n\n> \u26a0\ufe0f **Note:** SafeSchools Alert is **not monitored 24 hours a day**, so always call 911 for emergencies.\n\n---\n\n### \ud83e\udde0 Mental Health Crisis\nIf you or someone you know is in crisis, call or text **988** to reach a trained crisis counselor, available **24 hours a day, 7 days a week**.\n\n---\n\n> *Intentionally submitting a false tip is a criminal offense.*"
     },
     {
       "id": 56,
@@ -777,7 +777,7 @@
         "reporting bullying": true,
         "process": true
       },
-      "answer": "## Reporting Bullying (HIB) Process in Everett Public Schools\n\nBased on the handbook, here is the process for reporting bullying (Harassment, Intimidation, and Bullying/HIB):\n\n---\n\n### **Step 1: Choose How to Report**\nYou have three options for reporting:\n\n- **Anonymous** \u2013 You do not have to reveal your identity (e.g., dropping an unsigned form). Note that no disciplinary action can be taken based solely on an anonymous report.\n- **Confidential** \u2013 Your name is kept secret from the accused, but again, no disciplinary action can be taken based solely on a confidential report.\n- **Non-confidential** \u2013 You agree to be identified, which allows for a fuller investigation and potential disciplinary action.\n\n---\n\n### **Step 2: Submitting the Report**\n- **All staff members** are responsible for receiving oral and written reports.\n- Staff will **attempt to resolve the incident immediately** when possible.\n- If unresolved, a **HIB Incident Report Form** will be provided and submitted to the **principal or designee**.\n\n---\n\n### **Step 3: Investigation**\n- All unresolved, severe, or persistent HIB reports will be **investigated promptly**.\n- Students may have a **trusted adult** (parent, guardian, mentor, etc.) with them throughout the process.\n- If there is **immediate physical danger**, law enforcement will be contacted."
+      "answer": "## Reporting Bullying in Everett Public Schools\n\nBased on the Student Rights and Responsibilities Handbook, here is the process for reporting bullying (HIB - Harassment, Intimidation, and Bullying):\n\n### Step 1: Choose How to Report\nYou have three options for reporting:\n- **Anonymous** \u2013 You do not have to reveal your identity (e.g., dropping an unsigned form in a complaint box or using an online reporting process)\n- **Confidential** \u2013 You can ask that your identity be kept secret from the accused and other students\n- **Non-confidential** \u2013 You agree to file a report openly, which may require the district to share your information with those involved\n\n> \u26a0\ufe0f **Important:** No disciplinary action can be taken against an alleged aggressor based solely on an anonymous or confidential report.\n\n### Step 2: Submit an Incident Report\n- **All staff members** are responsible for receiving oral and written reports\n- Staff will attempt to resolve the incident immediately if possible\n- If unresolved, an **HIB Incident Report Form** will be provided and submitted to the **principal or designee**\n\n### Step 3: Investigation\n- All unresolved, severe, or persistent HIB reports will be **investigated promptly**\n- Students may have a **trusted adult** (parent, guardian, staff member, etc.) with them throughout the process\n- If there is **immediate physical danger**, law enforcement will be contacted"
     },
     {
       "id": 57,
@@ -789,7 +789,7 @@
         "anonymous tip line": false,
         "safety": true
       },
-      "answer": "Yes, Everett Public Schools does have an anonymous tip system for safety issues. According to the district's safety information, they use **SafeSchools Alert (Vector Alert)** to report concerns about:\n\n- Bullying\n- Harassment\n- Drugs\n- Vandalism\n- Other safety issues\n\nYou can submit a tip in **four ways**, including through the **Vector Alert App** for Android or Apple smartphones. When using the app, you would enter the code **#1350** when prompted.\n\nA few important things to note:\n- **SafeSchools Alert is NOT monitored 24 hours a day**, so any in-progress or life safety emergency should be reported immediately to **911**\n- Every tip submitted is taken seriously and will be acted upon\n- Intentionally submitting a false tip is a **criminal offense**\n\nAdditionally, if you or someone you know is in crisis, you can call or text **988** to reach the National Suicide Prevention Lifeline, available 24 hours a day, 7 days a week."
+      "answer": "Yes, Everett Public Schools has an anonymous tip system called **SafeSchools Alert (Vector Alert)** for reporting safety concerns. Here are the key details:\n\n- **What you can report:** Bullying, harassment, drugs, vandalism, or any safety issue\n- **How to submit a tip:** Four convenient ways are available, including via the **Vector Alert App** for Android or Apple smartphones\n- **App code:** Enter **#1350** when prompted in the app\n\n**Important notes:**\n- All tips are reviewed promptly\n- Every tip is taken seriously and will be acted upon\n- Intentionally submitting a **false tip is a criminal offense**\n- SafeSchools Alert is **not monitored 24 hours a day**\n- If you are in **immediate danger**, call **911** instead"
     },
     {
       "id": 58,
@@ -801,19 +801,19 @@
         "safety drills": true,
         "year": true
       },
-      "answer": "Based on the context provided from Everett Public Schools' materials, **there is no information about safety drills** conducted throughout the year.\n\nThe available context covers topics such as staff/student boundaries, athletic codes, school climate improvement, student dress, and transportation, but does not include any details about safety drill programs or schedules.\n\nFor accurate information about safety drills, I'd recommend contacting Everett Public Schools directly or checking their official website at **everettsd.org**."
+      "answer": "Based on the context provided from Everett Public Schools' materials, **there is no information about safety drills conducted throughout the year**.\n\nThe available context covers topics such as staff/student boundaries, athletic codes, school climate improvement, student dress, and transportation, but does not mention any specific safety drill programs or schedules.\n\nFor accurate information about safety drills, I'd recommend contacting Everett Public Schools directly or visiting their official website at **everettsd.org**."
     },
     {
       "id": 59,
       "category": "safety",
       "question": "Who do I contact in a school emergency?",
       "source_page": "safety",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
-        "school emergency": true,
+        "school emergency": false,
         "contact": true
       },
-      "answer": "Based on the information provided in the context, **I cannot answer that question**. The handbook excerpts provided do not include specific contact information or procedures for school emergencies.\n\nFor guidance on who to contact in a school emergency, I would recommend:\n- Visiting **everettsd.org** directly for more complete information\n- Contacting your **specific school's main office**"
+      "answer": "Based on the information provided in the context, I **cannot answer** that question. The handbook excerpts provided do not contain specific contact information for school emergencies.\n\nI'd recommend visiting **everettsd.org** directly or calling your student's school office for emergency contact information."
     },
     {
       "id": 60,
@@ -826,19 +826,19 @@
         "job": true,
         "Everett Public Schools": true
       },
-      "answer": "## Applying for a Job at Everett Public Schools\n\nHere's a step-by-step guide to the application process:\n\n### 1. \ud83d\udda5\ufe0f Create an Account\n- Find a job opening you're interested in at **everettsd.org/eps-employment**\n- Click the **apply button** on the vacancy listing\n- Enter your **email address and password** on the Frontline application page\n- *Note: If you already have a Frontline account, your email will be recognized and you can import your existing information*\n\n### 2. \ud83d\udcdd Complete the Application\n- The online form takes approximately **30\u201345 minutes**\n- Fill in all fields marked with an **asterisk** (required fields)\n- Enter dates in the formats shown\n- Your application **cannot be submitted** until all required fields are complete\n\n### 3. \u2705 Submit Your Application\n- Click **\"Next Page\"** to progress through the form\n- Click **\"Submit\"** when finished\n- You will receive a **confirmation** of successful submission\n- It is recommended that you **print a copy** for your records\n\n### 4. \ud83d\udcc4 Complete Additional Requirements\nAfter submitting, you will need to provide supporting documents. These vary by position type but may include:\n- **Letter of Introduction**\n- **Letters of Recommendation**\n- **Reference Forms** *(at least one must be from a supervisor)*\n- **Transcripts**\n\n> \u26a0\ufe0f Only **complete applications** with all supporting documents returned **before the closing date** will be screened."
+      "answer": "## Applying for a Job at Everett Public Schools\n\nHere are the steps to apply:\n\n### 1. Create an Account\n- Find a job opening that interests you at **everettsd.org/eps-employment**\n- Click the **Apply button** on the vacancy you want\n- Enter your **email address and password** to create an account\n- *(If you already have a Frontline account, your email will be recognized and you can import your information)*\n\n### 2. Complete the Application\n- The online application takes approximately **30\u201345 minutes**\n- Fill in all required fields *(marked with an asterisk)*\n- Make sure dates are entered in the correct format\n\n### 3. Submit Your Application\n- Click **\"Next Page\"** to progress through the form\n- Click **\"Submit\"** when finished\n- You will receive a **confirmation of successful submission**\n- It is recommended that you **print a copy** for your records\n\n### 4. Complete Additional Requirements\nDepending on the position, you may also need to submit:\n- **Letter of Introduction**\n- **Reference forms** *(emailed automatically to your references)*\n- **Letters of Recommendation**\n- **Transcripts**\n\n> \u26a0\ufe0f Only **complete applications** with all supporting documents returned **before the closing date** will be screened."
     },
     {
       "id": 61,
       "category": "employment",
       "question": "Does EPS hire substitute teachers?",
       "source_page": "employment",
-      "passed": false,
+      "passed": true,
       "keywords_found": {
         "EPS": true,
-        "substitute teachers": false
+        "substitute teachers": true
       },
-      "answer": "Based on the context provided, I **cannot answer** that question. The available information about Everett Public Schools employment only covers general topics such as benefits, collective bargaining, and non-discrimination policies. There is **no specific mention of substitute teacher hiring** in the provided context.\n\nFor accurate information about substitute teaching positions, I'd recommend:\n- Visiting **everettsd.org/eps-employment**\n- Calling **425-385-4000**"
+      "answer": "Based on the information provided in the context, **I cannot answer that question**. The context includes some general information about EPS employment (such as benefits, collective bargaining, and non-discrimination policies), but does not specifically mention substitute teachers or substitute hiring practices.\n\nFor more details, I'd recommend visiting **everettsd.org/eps-employment** or contacting Everett Public Schools directly at **425-385-4000**."
     },
     {
       "id": 62,
@@ -847,10 +847,10 @@
       "source_page": "employment",
       "passed": false,
       "keywords_found": {
-        "positions": false,
+        "positions": true,
         "currently open": false
       },
-      "answer": "Based on the information provided in the context, I don't have any details about current job openings at Everett Public Schools. The context only contains information about school calendars, office hours, and district policies.\n\nFor information about current job openings, I'd recommend visiting the **Everett Public Schools website directly** at everettsd.org, where you may find an employment or careers section."
+      "answer": "Based on the context provided, there is **no information about open positions or job openings** at Everett Public Schools. The context only contains information from the **2026-2027 High School Course Catalog**.\n\nFor information about current job openings, I'd recommend visiting the Everett Public Schools website at **www.everettsd.org** or calling **425-385-4000**."
     },
     {
       "id": 63,
@@ -862,7 +862,7 @@
         "hiring process": true,
         "teacher": true
       },
-      "answer": "## Hiring Process for a New Teacher at Everett Public Schools\n\nBased on the available information, here are the steps for applying for a **certificated (teaching) position**:\n\n### 1. **Create an Account & Start Application**\n- Click the apply button for the vacancy you're interested in\n- Enter your email and password to create a Frontline account (or import info if you have an existing account)\n\n### 2. **Complete the Online Application**\n- Takes approximately **30\u201345 minutes**\n- All fields marked with an asterisk are required\n- Dates must be entered in the formats shown\n\n### 3. **Submit Your Application**\n- Click \"Next Page\" to progress, then \"Submit\" when finished\n- You'll receive a confirmation of successful submission\n- Print a copy for your records\n\n### 4. **Complete Additional Requirements**\nThe following documents are required for certificated positions:\n- \u2705 **Letter of Introduction** (required for *each* position applied for)\n- \u2705 **3 Letters of Recommendation**\n- \u2705 **2 Certificated Reference Forms** (1 must be from a supervisor)\n- \u2705 **Unofficial Transcripts** (must be dated and show degree earned)\n\n> **Note:** Reference forms are emailed automatically to your references upon application submission. Only **complete applications** with all supporting documents returned **before the closing date** will be screened."
+      "answer": "## Hiring Process for New Teachers at Everett Public Schools\n\nBased on the available information, here are the steps to apply for a **certificated (teaching) position**:\n\n1. **Create an Account & Start Application**\n- Click the apply button for the vacancy you're interested in on the Frontline application page\n- Enter your email and password (existing Frontline accounts will be recognized)\n\n2. **Complete the Online Application**\n- Takes approximately **30-45 minutes**\n- All fields marked with an asterisk are required\n- Dates must be entered in the formats shown\n\n3. **Submit Your Application**\n- Click \"Next Page\" to progress, then \"Submit\" when finished\n- A confirmation of successful submission will be provided\n- Print a copy for your records\n\n4. **Complete Additional Requirements** *(all must be received before the closing date)*\n- \u2705 Letter of Introduction (required for **each** position applied for)\n- \u2705 3 Letters of Recommendation\n- \u2705 **2 Certificated Reference Forms** (at least 1 must be from a supervisor)\n- \u2705 Unofficial Transcripts (must be dated and show degree earned)\n\n> **Note:** Only **complete applications** with all supporting documents will be screened.\n\nFor available positions, visit: **everettsd.org/eps-employment**"
     },
     {
       "id": 64,
@@ -875,19 +875,19 @@
         "online": true,
         "pay": true
       },
-      "answer": "## Paying School Fees Online\n\nEverett Public Schools offers **two online payment options**:\n\n---\n\n### Option 1: Payments Online\n- Visit the Payments Online portal on the Everett Public Schools website\n- **Username:** Your student's district-assigned student ID number\n- **Password:** Your student's registered last name (**must be entered in UPPERCASE letters**)\n- If you have multiple students, you will need to **log in separately for each one**\n- You can pay fees, fines, and view historical receipts\n- **Currently, there are no convenience fees** for online purchases\n\n---\n\n### Option 2: MySchoolBucks\n- Available online or through the **free mobile app** (available for both Android and Apple devices)\n- Search for **\"My School Bucks\"** or **\"MSB Parents\"** in the Apple or Play Store\n- Allows you to:\n  - Add funds and make payments\n  - Set up automatic payments\n  - Track balances and purchases\n  - Monitor cafeteria purchase history\n  - Receive low balance notifications\n\n---\n\nBoth systems accept **major credit/debit cards and electronic checks**, allowing you to make payments anytime without visiting the school office."
+      "answer": "## Paying School Fees Online\n\nEverett Public Schools offers **two online payment options**:\n\n---\n\n### Option 1: Payments Online\n- Log in using your **student's district-assigned ID number** as your username\n- Enter your **student's registered last name in UPPERCASE letters** as your password\n- If you have multiple students, you will need to **log in separately for each one**\n- You can pay fees, fines, and other school costs\n- **No convenience fees** are currently charged for online purchases\n\n---\n\n### Option 2: MySchoolBucks\n- Pay for **meals, activity fees, and other school-related expenses** online or through the mobile app\n- Features include:\n  - Adding funds and setting up **automatic payments**\n  - Tracking balances and purchases\n  - Transferring funds between siblings\n  - Receiving **low balance notifications**\n- A **free app** is available for both Android and Apple devices (search \"My School Bucks\" or \"MSB Parents\" in the app store)\n\n---\n\nBoth systems accept **major credit/debit cards and electronic checks**, and are available **anytime** without needing to visit the school office."
     },
     {
       "id": 65,
       "category": "payments",
       "question": "What payment methods does EPS accept?",
       "source_page": "payments",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
         "payment methods": true,
-        "EPS": true
+        "EPS": false
       },
-      "answer": "## Payment Methods Accepted by Everett Public Schools\n\nBased on the information provided, EPS accepts the following payment methods:\n\n### Online Payments\n- **Major credit/debit cards**\n- **Electronic checks**\n- Available through **Payments Online** or **MySchoolBucks** (also accessible via mobile app)\n\n### In-Person Payments\n- **Cash** *(Elementary only: must be placed in a sealed, clearly labeled baggie or envelope with student's First and Last name and student ID number)*\n- **Checks** \u2013 made payable to the \"School Name\" or Everett Public Schools\n  - \u26a0\ufe0f Checks **must** have an imprinted name and address\n  - Please write your **student's name or ID number** in the memo line\n\n> **Note:** There are currently **no convenience fees** for online purchases, though this will be reevaluated in future years."
+      "answer": "Based on the context, Everett Public Schools accepts the following payment methods:\n\n1. **Online Payments** through two platforms:\n   - **Payments Online** \u2013 accepts major credit/debit cards and electronic checks\n   - **MySchoolBucks** \u2013 allows online payments or payments through their mobile app\n\n2. **Cash** \u2013 Elementary students must provide cash in a **sealed and clearly labeled baggie or envelope** with the student's first and last name and student ID number\n\n3. **Checks** \u2013 made payable to the \"School Name\" or Everett Public Schools, with the following requirements:\n   - Must have an **imprinted name and address**\n   - Student's **name or ID number** must be written in the memo line"
     },
     {
       "id": 66,
@@ -900,19 +900,19 @@
         "online": true,
         "pay": true
       },
-      "answer": "Based on the information provided, there is **no specific mention of paying for field trips online**.\n\nHowever, the context does describe two online payment options that may be relevant:\n\n- **Payments Online** \u2013 allows parents to make payments for Everett Public Schools purchases, fees, and fines. On a school-by-school basis, there may also be a **limited offering of school and district-sponsored items or classes available for internet purchase**.\n- **MySchoolBucks** \u2013 allows families to securely pay for student meals, activity fees, and other school-related expenses online or through the mobile app.\n\nFor specific information about paying for a field trip, I'd recommend **contacting your child's school directly**, as available payment options may vary by school."
+      "answer": "Based on the information provided, the context does not specifically mention field trip payments. However, it does explain that **online payments for school-related costs** can be made through two platforms:\n\n1. **Payments Online** \u2013 where you can pay for school purchases, fines, and fees. You log in using your student's district-assigned ID number as the username and their last name (in UPPERCASE) as the password.\n\n2. **MySchoolBucks** \u2013 where you can pay for activity fees and other school-related expenses online or through the mobile app.\n\nFor specific information about paying for a field trip, I would recommend **contacting your child's school directly**, as the context does not confirm whether field trip payments are available through these platforms."
     },
     {
       "id": 67,
       "category": "payments",
       "question": "Can I set up automatic payments for lunch accounts?",
       "source_page": "payments",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
         "automatic payments": true,
-        "lunch accounts": true
+        "lunch accounts": false
       },
-      "answer": "Yes! You can set up automatic payments for lunch accounts through **MySchoolBucks**. According to the information provided, MySchoolBucks lets families:\n\n- **Set up automatic payments**\n- Add funds\n- Track balances and purchases\n- Monitor cafeteria purchase history\n\nYou can access MySchoolBucks online or through their **free mobile app**, available for both **Android and Apple** devices. Search for \"My School Bucks\" or \"MSB Parents\" in the Apple or Play Store."
+      "answer": "Yes! According to the information provided, **MySchoolBucks** allows you to set up **automatic payments** for student meals. With MySchoolBucks, you can:\n\n- Add funds to your child's account\n- Set up automatic payments\n- Track balances and purchases\n- Monitor cafeteria purchase history\n\nYou can access MySchoolBucks online or through the **free mobile app**, available for both **Android and Apple** devices (search for \"My School Bucks\" or \"MSB Parents\" in the app store)."
     },
     {
       "id": 68,
@@ -925,7 +925,7 @@
         "evaluation": true,
         "request": true
       },
-      "answer": "## Requesting a Special Education Evaluation\n\nBased on the information available in the context, here is what is mentioned about special education evaluations:\n\nIf your child **does not have an IEP or 504 Plan**, but is reasonably believed to have a mental or physical disability or impairment, the district will:\n\n- **Inform you** of your right to obtain an appropriate evaluation **at no cost to you** to determine whether your child has a disability or impairment\n- Determine if your child needs **accommodations, special education services, or related services**\n\nIf you **give consent** for an evaluation:\n- Time will be allowed for the evaluation to be completed\n- If your child is found eligible, **a plan will be developed** to address their needs\n\n---\n\n> \u26a0\ufe0f **Please note:** The context provided does not include detailed step-by-step instructions for *initiating* a special education evaluation request.\n\nFor more specific guidance, I recommend:\n- **Contacting your child's school directly**\n- Calling **Everett Public Schools at 425-385-4000**\n- Visiting **everettsd.org** for additional resources\n\nThe district's **Special Services** team can walk you through the formal referral and evaluation process to ensure your child receives the individualized support they need."
+      "answer": "## Requesting a Special Education Evaluation\n\nBased on the information available in the context, here is what is mentioned about special education evaluations:\n\nIf your child **does not have an existing IEP or 504 Plan**, but is reasonably believed to have a **mental or physical disability or impairment**, the district will:\n\n- **Inform you** of your right to obtain an appropriate evaluation **at no cost to you** to determine whether your child has a disability or impairment and needs:\n  - Accommodations\n  - Special education services\n  - Related services\n\nThis includes students with **suspected emotional or behavioral disabilities**.\n\nIf the school obtains your **consent to conduct an evaluation**, time will be allowed for it to be completed. If your child is found eligible, **a plan will be developed** to address their needs.\n\n---\n\n> \u26a0\ufe0f **Please note:** The context does not provide specific step-by-step instructions on how to *initiate* a special education evaluation request. For more detailed guidance, I recommend:\n> - Contacting your **child's school directly**\n> - Reaching out to **Everett Public Schools** at **425-385-4000**\n> - Visiting **everettsd.org** for additional resources on Special Services Placement"
     },
     {
       "id": 69,
@@ -938,7 +938,7 @@
         "504 plan": true,
         "difference": true
       },
-      "answer": "Based on the context provided, I **cannot answer** that question. The handbook excerpts mention IEPs and 504 plans in various situations (such as cell phone accommodations, attendance interventions, and special education planning), but **do not explain or define the differences between the two**.\n\nFor a detailed explanation of the differences between an IEP and a 504 plan, I'd recommend:\n- Visiting **everettsd.org** for more information\n- Contacting **Everett Public Schools** directly for guidance"
+      "answer": "Based on the context provided, I **cannot answer** that question. The documents from Everett Public Schools mention IEPs (Individualized Education Programs) and 504 plans in various situations, but **do not provide a definition or explanation of the differences between the two**.\n\nFor an accurate explanation of the differences, I would recommend:\n- Contacting **Everett Public Schools** directly\n- Visiting **everettsd.org** for more information"
     },
     {
       "id": 70,
@@ -951,7 +951,7 @@
         "rights": true,
         "IEP meeting": true
       },
-      "answer": "Based on the information provided in the context, I can only share **limited information** specifically related to IEP meetings. The context mentions that:\n\n- For **elementary students with an IEP**, if a student has excessive excused absences, the district is required to **reconvene the IEP team** (rather than hold a standard attendance conference) to address attendance barriers.\n- For **students with an existing IEP** who have unexcused absences, the district must **convene the student's IEP team**, including a behavior specialist or mental health specialist where appropriate, to consider reasons for absences.\n\nHowever, the context provided **does not contain detailed information about parental rights specifically within IEP meetings**.\n\nFor comprehensive information about your rights as a parent in IEP meetings, I would recommend:\n- **Contacting Everett Public Schools directly**\n- Visiting **everettsd.org** for additional resources\n- Reviewing your **parental rights under IDEA (Individuals with Disabilities Education Act)**, which governs IEP processes\n\nI want to make sure you get accurate and complete information rather than guessing at details not covered in the provided context."
+      "answer": "Based on the context provided, I can only share **limited information** specifically related to IEP meetings. The handbook mentions IEPs primarily in the context of **attendance**, stating that:\n\n- For elementary students with excessive **excused absences**, a conference is not required if certain conditions are met, but if the student has an **IEP or 504 plan**, the team that created the program or plan must be **reconvened**.\n- For students with **unexcused absences**, if a student has an existing **IEP or 504 plan**, the district must convene the student's IEP or 504 team (including a behavior or mental health specialist where appropriate) to consider reasons for absences.\n\n---\n\n\u26a0\ufe0f **The provided context does not contain detailed information about your full rights as a parent in an IEP meeting.**\n\nFor comprehensive information about parental rights in IEP meetings, I would recommend:\n- Contacting **Everett Public Schools** directly\n- Visiting **everettsd.org** for additional resources\n- Reviewing your **procedural safeguards notice**, which is required to be provided to parents of students with IEPs under federal law (IDEA)"
     },
     {
       "id": 71,
@@ -964,7 +964,7 @@
         "district": false,
         "evaluate": false
       },
-      "answer": "Based on the information provided in the context, I **cannot answer** that specific question. The context does not contain information about timelines for **evaluating a child** (such as for special education or other assessments).\n\nFor an accurate answer, I recommend:\n- **Contacting Everett Public Schools directly** at everettsd.org\n- Speaking with your child's **school administrator or counselor**"
+      "answer": "Based on the context provided from the Everett Public Schools handbook, there is **no information about evaluating a child** (such as for special education or other assessments).\n\nThe context only covers topics related to **student discipline, suspensions, expulsions, and HIB (Harassment, Intimidation, and Bullying) investigations and appeals**.\n\nFor information about student evaluations, I'd recommend contacting **Everett Public Schools directly** or visiting their official website at **everettsd.org**."
     },
     {
       "id": 72,
@@ -976,7 +976,7 @@
         "special education services": true,
         "contact": true
       },
-      "answer": "Based on the information provided in the context, there isn't specific contact information listed for special education services inquiries.\n\nHowever, the context does mention that for **concerns about disability discrimination**, you can contact:\n\n**Dave Peters**, Section 504 Coordinator / Director of Student Services\n- \ud83d\udcde 425-385-4063\n- \ud83d\udce7 DPeters@everettsd.org\n- \ud83d\udcee PO Box 2098, Everett WA 98213\n\nFor more specific questions about special education services enrollment, I would recommend **contacting your neighborhood school directly**, as the context indicates schools can assist with various enrollment and services questions."
+      "answer": "Based on the context provided, there is no specific contact information listed for special education services inquiries.\n\nHowever, the context does mention that **Dave Peters** is the **Section 504 Coordinator / Director of Student Services**, who handles concerns about disability discrimination:\n- \ud83d\udcde **Phone:** 425-385-4063\n- \ud83d\udce7 **Email:** DPeters@everettsd.org\n- \ud83d\udcec **Mail:** PO Box 2098, Everett WA 98213\n\nFor more specific special education services questions, I'd recommend contacting your **neighborhood school directly**, as the context does not provide further details on this topic."
     },
     {
       "id": 73,
@@ -988,7 +988,7 @@
         "accommodations": true,
         "students with disabilities": true
       },
-      "answer": "## Accommodations for Students with Disabilities\n\nBased on the handbook, here are the accommodations referenced for students with disabilities:\n\n### Students with Existing IEP or 504 Plans\n- When a student has multiple unexcused absences, the district **must convene the student's IEP team or 504 team**, including a behavior specialist or mental health specialist where appropriate, to consider the reasons for absences\n- If needed and with parent/guardian consent, the district will conduct a **functional behavior assessment** and complete a detailed behavior plan\n\n### Students Suspected of Having a Disability (without existing IEP or 504)\n- The district will inform the parent/guardian of the **right to obtain an appropriate evaluation at no cost** to determine if the student has a disability and needs:\n  - Accommodations\n  - Special education services\n  - Related services\n- If the student is found eligible after evaluation, **a plan will be developed** to address the student's needs\n\n### Accessibility of Electronic Resources\n- All district-sponsored programs, activities, meetings, and services will be **accessible to individuals with disabilities**, including those with hearing, vision, and/or speech disabilities\n\n---\n*For more specific information about available accommodations, it is recommended to contact your school's counselor or principal directly.*"
+      "answer": "## Accommodations for Students with Disabilities\n\nBased on the handbook, here are the accommodations and supports mentioned for students with disabilities:\n\n### Students with Existing IEP or 504 Plans\n- Between the **2nd and 7th unexcused absence**, the district must **convene the student's IEP or 504 team**, including a behavior specialist or mental health specialist where appropriate, to consider the reasons for absences\n- If needed and with parent/guardian consent, the district may conduct a **functional behavior assessment** and develop a **detailed behavior plan**\n\n### Students Suspected of Having a Disability (Without an IEP or 504 Plan)\n- The district will **inform parents/guardians of their right to obtain an appropriate evaluation at no cost** to determine if the student has a disability and needs:\n  - Accommodations\n  - Special education services\n  - Related services\n- This includes students with **suspected emotional or behavioral disabilities**\n- If consent is obtained and the student is found eligible, **a plan will be developed** to address the student's needs\n\n### Accessibility of Electronic Resources\n- All **district-sponsored programs, activities, meetings, and services** will be accessible to individuals with disabilities, including those with **hearing, vision, and/or speech disabilities**\n\n> *For more specific accommodation information, contacting your school's counselor or principal directly would be recommended.*"
     },
     {
       "id": 74,
@@ -1001,7 +1001,7 @@
         "counselor": true,
         "schedule": true
       },
-      "answer": "Based on the information provided in the context, **there is no information about how to schedule an appointment with a child's counselor**.\n\nFor assistance with this question, I recommend contacting your child's school directly. You can reach **Everett Public Schools** at:\n\n- \ud83d\udcde **425-385-4000**\n- \ud83c\udf10 **everettsd.org**\n- \ud83d\udccd 3900 Broadway, Everett, WA 98201"
+      "answer": "Based on the information provided in the context, **there is no information about how to schedule an appointment with a child's school counselor**.\n\nFor assistance with this question, I would recommend contacting your child's school directly. You can reach **Everett Public Schools** at:\n\n- \ud83d\udcde **425-385-4000**\n- \ud83c\udf10 **everettsd.org**\n- \ud83d\udccd 3900 Broadway, Everett, WA 98201"
     },
     {
       "id": 75,
@@ -1014,7 +1014,7 @@
         "resources": true,
         "students": true
       },
-      "answer": "Based on the context provided, I cannot give you a comprehensive answer about specific mental health resources that Everett Public Schools offers students.\n\nThe context does mention a few related points:\n- **Mental health wellness** is listed as an example of a health condition that qualifies for an **excused absence**\n- **School mental health professionals** are listed as part of school staff\n- **Social and emotional learning (SEL)** is referenced as part of the school climate framework\n\nHowever, the context does **not** provide detailed information about specific mental health programs, services, or resources available to EPS students.\n\nFor more specific information, I would recommend:\n- Visiting **everettsd.org**\n- Contacting your **school counselor or principal**\n- Calling the district at **425-385-4000**"
+      "answer": "Based on the context provided, there is **no specific information** about mental health resources offered by Everett Public Schools to students.\n\nThe context does mention mental health in a limited way \u2014 specifically that **mental health wellness and behavioral health treatment** (including in-patient or out-patient treatment for chemical dependency or mental health) are recognized as valid reasons for **excused absences**. However, no details about specific mental health programs, counseling services, or resources available to students are included in the provided context.\n\nFor accurate information about mental health resources, I would recommend contacting **Everett Public Schools directly** or visiting their official website."
     },
     {
       "id": 76,
@@ -1027,19 +1027,19 @@
         "support": true,
         "request": true
       },
-      "answer": "Based on the information provided in the context, there is no specific guidance about how to request **college counseling support**.\n\nHowever, the context does mention that for topics related to college-level academic programs (such as Advanced Placement, College in the High School, or Running Start), **students should contact their high school counselor** for more information.\n\nFor more specific guidance on college counseling support, I'd recommend reaching out directly to **Everett Public Schools** or visiting **everettsd.org** for additional resources."
+      "answer": "Based on the information provided in the context, there isn't specific guidance on how to request college counseling support. However, the context does indicate that **students should see their high school counselor** for information related to college preparation and course options.\n\nHere are the **counseling offices** listed for each high school:\n\n- **Cascade High School** Counseling Office\n- **Everett High School** Counseling Office\n- **Henry M. Jackson High School** Counseling Office\n- **Sequoia High School** Counseling Office\n\nAdditionally, for **online high school options**, you can reach out to:\n- \ud83c\udf10 **Website:** everettsd.org/onlinehigh\n- \ud83d\udce7 **Email:** HSOnlineOptions@everettsd.org\n\nFor more specific details on how to request counseling support, I'd recommend contacting your school's counseling office directly."
     },
     {
       "id": 77,
       "category": "counseling",
       "question": "What is the student-to-counselor ratio at EPS?",
       "source_page": "counseling",
-      "passed": false,
+      "passed": true,
       "keywords_found": {
         "student-to-counselor ratio": true,
-        "EPS": false
+        "EPS": true
       },
-      "answer": "Based on the information provided in the context, there is **no mention of the student-to-counselor ratio** at Everett Public Schools. The context only references counselors in relation to AP courses, College in the High School programs, and Running Start guidance.\n\nFor this information, I would recommend contacting Everett Public Schools directly at **everettsd.org** or reaching out to your specific school's main office."
+      "answer": "The context provided does not contain any information about the student-to-counselor ratio at Everett Public Schools. I can only answer questions based on the information provided, which comes from the EPS High School Course Catalog 2026/2027. For this information, I'd recommend contacting Everett Public Schools directly."
     },
     {
       "id": 78,
@@ -1051,7 +1051,7 @@
         "crisis counseling": true,
         "services": true
       },
-      "answer": "Based on the context provided from Everett Public Schools' handbook, **there is no information about crisis counseling services**. The documents provided cover topics such as Title IX, nondiscrimination policies, gender-inclusive schools, complaint procedures, and student rights, but do not mention crisis counseling.\n\nFor more specific information, I'd recommend contacting Everett Public Schools directly at **425-385-4000**."
+      "answer": "Based on the context provided, there is **no information about crisis counseling services** offered by Everett Public Schools. The context only covers high school course catalog information for 2026-2027.\n\nFor accurate information about crisis counseling services, I would recommend contacting Everett Public Schools directly."
     },
     {
       "id": 79,
@@ -1063,7 +1063,7 @@
         "sports": true,
         "high school students": false
       },
-      "answer": "Based on the context provided, Everett Public Schools high school athletics participate in the **Western Conference (Wesco)** and the following sports are mentioned:\n\n- Football\n- Basketball\n- Soccer\n- Wrestling\n- Track\n- Volleyball\n- Bowling (start date TBD)\n- Boys/Girls Lacrosse *(offered through the Everett Lacrosse Club, not directly by the district)*\n\n> **Note:** The context states this list is not necessarily exhaustive. For complete and detailed information, you may want to check the individual school schedules linked on the [Everett Public Schools Athletics page](https://www.everettsd.org/athletics) for **Cascade High School**, **Everett High School**, and **HM Jackson High School**."
+      "answer": "Based on the context provided, the information is limited on this topic. The sources mention that high schools participate in the **Western Conference (Wesco)**, with sports such as:\n\n- **Football**\n- **Basketball**\n- **Soccer**\n- **Wrestling**\n- **Track**\n- **Volleyball**\n\nAdditionally, **Boys/Girls Lacrosse** is offered through the **Everett Lacrosse Club** (not directly by the district).\n\n> \u26a0\ufe0f *This list may not be complete. For a full and current list of high school sports offered, it is recommended to visit [everettsd.org/athletics](https://www.everettsd.org/athletics) or contact the Athletics Department at 3721 Oakes Avenue, Everett, WA 98201.*"
     },
     {
       "id": 80,
@@ -1075,7 +1075,7 @@
         "GPA": true,
         "varsity sports": true
       },
-      "answer": "Based on the information provided in the Everett Public Schools handbook context, there is **no specific GPA requirement mentioned** for playing varsity sports.\n\nThe academic eligibility requirements described focus on **passing classes**, not a specific GPA. Specifically:\n\n- High school students must pass **five (5) classes** to maintain full academic eligibility at the conclusion of a trimester/semester.\n- Middle school students must pass **six (6) classes**.\n- During the season, athletes must be **passing all classes** or face academic probation or suspension.\n\nIf you need more specific information, I'd recommend contacting your school's athletic coordinator directly."
+      "answer": "Based on the context provided, there is **no specific GPA requirement mentioned** for playing varsity sports. The information available discusses **academic eligibility in terms of passing classes** (students must pass five classes per semester in high school to maintain full academic eligibility), but does not state a specific GPA requirement.\n\nFor more detailed information, I'd recommend contacting your school's athletic coordinator directly."
     },
     {
       "id": 81,
@@ -1087,7 +1087,7 @@
         "basketball": true,
         "tryouts": false
       },
-      "answer": "Based on the information available in the context, I can see that **High School Winter Sports start on November 16, 2026** and **Middle School Winter I Sports start early November 2026** (which would include basketball), but **specific tryout dates for basketball are not mentioned** in the provided information.\n\nFor details on basketball tryout dates, I'd recommend:\n- Checking the schedule links for your specific school on the **Everett Public Schools Athletics page** at [everettsd.org/athletics](https://www.everettsd.org/athletics)\n- Contacting the **Athletics Department** at 3721 Oakes Avenue, Everett, WA 98201"
+      "answer": "Based on the information provided in the context, I **cannot answer** that specific question. The context does not include details about **basketball tryout dates or schedules**.\n\nWhat I can tell you is that:\n- **High School Winter Sports** (which includes basketball) **start on November 16, 2026**\n- **Middle School Winter I Sports** start **early November 2026**\n\nFor specific tryout information, I'd recommend contacting the **Athletics Department** directly:\n\ud83d\udccd 3721 Oakes Avenue, Everett, 98201\n\nOr visiting **everettsd.org/athletics** for more details."
     },
     {
       "id": 82,
@@ -1100,7 +1100,7 @@
         "miss": true,
         "eligibility": true
       },
-      "answer": "Based on the context provided from the Everett Public Schools handbook, **there is no information about how many practices a student can miss before losing eligibility**.\n\nThe handbook does address academic eligibility, drug/alcohol violations, and attendance policies, but does not specify a number of missed practices that would affect eligibility.\n\nFor a precise answer, I'd recommend contacting Everett Public Schools directly or consulting a coach or athletic director."
+      "answer": "Based on the context provided from the Everett Public Schools handbook, **there is no information about how many practices a student can miss before losing eligibility**. The handbook does not address this specific situation.\n\nIf you need an answer to this question, I'd recommend contacting Everett Public Schools directly or visiting their website at everettsd.org for more information."
     },
     {
       "id": 83,
@@ -1112,7 +1112,7 @@
         "concussion protocol": true,
         "student athletes": true
       },
-      "answer": "Based on the context provided from the Everett Public Schools handbook, **there is no information about a concussion protocol for student athletes**.\n\nThe handbook excerpts provided cover topics such as academic eligibility requirements, drug/alcohol/tobacco violations, transportation rules, and athletic conduct expectations, but do **not** include any concussion protocol details.\n\nFor accurate information about concussion protocols, I would recommend:\n- Visiting **everettsd.org** directly\n- Contacting your school's **athletic coordinator**\n- Reaching out to the **building principal or athletic director**"
+      "answer": "Based on the context provided from the Everett Public Schools handbook, **there is no information about a concussion protocol for student athletes**.\n\nThe handbook sections provided cover topics such as academic eligibility, drug/alcohol/tobacco violations, athletic conduct expectations, transportation rules, and the appeals process \u2014 but do not include any concussion-related policies or procedures.\n\nFor accurate information about the concussion protocol, I'd recommend:\n- Visiting **everettsd.org** directly\n- Contacting your school's **athletic coordinator**\n- Reaching out to the **District Athletic Director**"
     },
     {
       "id": 84,
@@ -1124,7 +1124,7 @@
         "register": true,
         "sports team": true
       },
-      "answer": "## Registering for School Sports at Everett Public Schools\n\nBased on the available information, the context does not include specific details about how to register a child for a school sports team.\n\nHowever, here are a couple of relevant tips from the available information:\n\n- **Transferring students who are athletes**: If your high school student is an athlete, you should **check with the athletics director at their new school** to verify continued eligibility to participate in athletics.\n\n- **PE Competency Credit for Athletes**: If your student is looking to earn PE credit through athletics, they must:\n   - Currently participate in a **coach-supervised sport**\n   - Get **pre-approval from their school's PE Competency Coordinator**\n   - Meet specific application deadlines\n\nFor more specific information about registering for sports teams, I recommend **contacting your child's school directly**. You can find school contact information on the [School Enrollment Contacts page](https://www.everettsd.org/general-enrollment)."
+      "answer": "## Registering for School Sports in Everett Public Schools\n\nBased on the available information, the context does not provide specific details about how to register a child for a school sports team.\n\nHowever, here are a couple of relevant tips from the available information:\n\n- **If you are transferring schools**, check with the **athletics director at the new school** to verify your student's continued eligibility to participate in athletics.\n- **For PE Competency credit related to athletics**, students must currently participate in a **coach-supervised sport** and work with their school's PE Competency Coordinator:\n  - **Cascade HS:** Jacob Huizinga\n  - **Everett HS:** Tara Tri\n  - **Jackson HS:** David Hutt\n\nFor more specific information about signing up for sports teams, I would recommend **contacting your child's school directly** through the Schools Contact Information page on the Everett Public Schools website."
     },
     {
       "id": 85,
@@ -1136,7 +1136,7 @@
         "paperwork": true,
         "athletic eligibility": true
       },
-      "answer": "Based on the context provided, here is the paperwork/requirements needed for athletic eligibility:\n\n1. **Medical Insurance Evidence** \u2013 Students must provide proof of coverage with a minimum of **$25,000 in medical expenses**, or obtain coverage through the district's insurance plan.\n\n2. **Physical Examination** \u2013 Athletes must show evidence of having a **current physical examination** before participating.\n\n3. **Risk Acknowledgment Statement** \u2013 Both the **athlete and parent(s)/guardian(s)** must sign a statement acknowledging the risks of injuries and confirming the student will follow the coach's instructions.\n\n4. **Rules and Disciplinary Actions** \u2013 Rules and consequences are **distributed to each participant and their parents** prior to the beginning of an interscholastic activity season, which participants must be prepared to follow.\n\nAdditionally, for **PE Competency credit** (if applicable to athletics), students would need to:\n- Complete the **PE Competency Application form**\n- Submit the **Competency Packet** within 2 weeks of the season ending\n- Complete required **community athletics forms**, if applicable\n\n> *If you have specific questions about required forms, it is recommended to contact your school's athletic coordinator or PE Competency Coordinator for guidance.*"
+      "answer": "Based on the context provided, here is the paperwork required related to athletics:\n\n1. **Medical Insurance Evidence** \u2013 Students must provide proof of medical insurance coverage with a minimum of **$25,000 in medical expenses**, or obtain coverage through the district's insurance plan.\n\n2. **Physical Examination** \u2013 All athletes must show evidence of having a **current physical examination** before participating.\n\n3. **Risk Acknowledgment Statement** \u2013 Both the **athlete and parent(s)/guardian(s)** must sign a statement acknowledging the risks of injury and confirming the student will follow the coach's instructions.\n\nAdditionally, for students seeking **NCAA Division I or II eligibility**, the following items are needed:\n- Completed online registration with the NCAA Eligibility Center\n- Fee payment (fee waivers available)\n- Official transcripts from all high schools or programs\n\n> *Note: The context provided does not include a comprehensive list of all athletic eligibility paperwork. For complete eligibility requirements, it is recommended to contact your school's athletic coordinator or counselor.*"
     },
     {
       "id": 86,
@@ -1149,7 +1149,7 @@
         "recruiting": true,
         "student athletes": true
       },
-      "answer": "Based on the context provided from Everett Public Schools' handbook and website, **there is no information about a policy on recruiting student athletes**.\n\nThe available context does cover various athletic program policies, such as:\n- Equal athletic opportunities\n- Academic eligibility\n- Drug, alcohol, and tobacco violations\n- Equipment and facilities\n- Medical insurance requirements\n\nHowever, **recruiting is not addressed** in any of the provided source materials. For a definitive answer, I would recommend contacting Everett Public Schools directly or visiting **everettsd.org** for more information."
+      "answer": "Based on the context provided, there is **no information about a recruiting policy for student athletes** in Everett Public Schools.\n\nThe handbook context does describe the interscholastic athletic program in general terms, noting that it is a **voluntary program** and that \"all students are invited and encouraged to take part,\" but it does not address any specific recruiting policies or practices.\n\nFor more information on this topic, I'd recommend contacting Everett Public Schools directly."
     },
     {
       "id": 87,
@@ -1161,19 +1161,19 @@
         "summer programs": true,
         "EPS": false
       },
-      "answer": "Based on the context provided, there is **no information about summer programs** offered by Everett Public Schools.\n\nFor accurate information about summer programs, I'd recommend:\n- Visiting **everettsd.org**\n- Contacting the Academics Department at **3900 Broadway, Everett, WA 98201**\n- Calling **425-385-4000**"
+      "answer": "Based on the context provided, there is **no information about summer programs** offered by Everett Public Schools. The context focuses primarily on the high school course catalog for 2026/2027 and general academic program descriptions.\n\nFor information about summer programs, I'd recommend contacting Everett Public Schools directly or visiting their official website at **www.everettsd.org**."
     },
     {
       "id": 88,
       "category": "summer_programs",
       "question": "How do I register for summer school?",
       "source_page": "summer_programs",
-      "passed": true,
+      "passed": false,
       "keywords_found": {
-        "register": true,
+        "register": false,
         "summer school": true
       },
-      "answer": "Based on the information provided in the context, I **cannot answer** your question about registering for summer school. The context only covers general enrollment information for Everett Public Schools and does not include any details about summer school registration.\n\nFor assistance, I'd recommend:\n- **Contacting your neighborhood school directly** using the Schools Contact Information referenced on the [Everett Public Schools enrollment page](https://www.everettsd.org/general-enrollment)\n- Visiting the **Everett Public Schools website** for more information"
+      "answer": "Based on the information provided in the context, I **don't have any information about summer school registration** for Everett Public Schools.\n\nFor assistance, I would recommend:\n- **Contacting your neighborhood school directly** using the Schools Contact Information available on the enrollment page\n- Visiting the **Everett Public Schools website** for more specific program information"
     },
     {
       "id": 89,
@@ -1186,7 +1186,7 @@
         "free": false,
         "EPS students": false
       },
-      "answer": "The context provided does not contain any information about summer school or its costs for Everett Public Schools students. I'm unable to answer this question based on the available information.\n\nFor accurate details about summer school, I'd recommend:\n- Visiting **everettsd.org**\n- Calling **425-385-4000**"
+      "answer": "Based on the context provided, I cannot answer that question. The documents provided do not contain any information about summer school or its associated costs for Everett Public Schools students.\n\nFor accurate information about summer school, I'd recommend:\n- Visiting **everettsd.org**\n- Calling Everett Public Schools at **425-385-4000**"
     },
     {
       "id": 90,
@@ -1198,7 +1198,7 @@
         "schedule": true,
         "summer learning programs": true
       },
-      "answer": "Based on the information provided in the context, I **cannot answer** that question. The context does not contain any details about summer learning programs or their schedules.\n\nFor accurate information about summer learning programs, I recommend visiting the **Everett Public Schools website at everettsd.org** or contacting the district directly."
+      "answer": "Based on the information provided in the context, I **cannot answer** this question. The context does not contain specific details about summer learning programs or their schedules.\n\nThe context does include some general summer office hours information (such as main offices being open on Wednesdays from July 8\u2013August 12, 9:30am\u2013noon), but there is **no information about summer learning programs specifically**.\n\nFor accurate information about summer learning programs, I'd recommend:\n- Visiting the **Everett Public Schools website** at everettsd.org\n- Contacting your **school's main office** directly"
     },
     {
       "id": 91,
@@ -1210,7 +1210,7 @@
         "school nurse": true,
         "contact": true
       },
-      "answer": "Based on the information provided in the context, **I cannot answer that question**. The handbook does not include the name or contact information for a specific school nurse.\n\nFor this information, I would recommend **contacting your child's school directly**, as nurses are typically assigned at the school level. You can also visit the district website at **www.everettsd.org** for additional contact information."
+      "answer": "Based on the information provided in the context, **I cannot answer that question**. The handbook does not include the name or contact information for a specific school nurse.\n\nFor this information, I would recommend:\n- **Contacting your child's school directly**\n- Visiting the district website at **www.everettsd.org**"
     },
     {
       "id": 92,
@@ -1220,10 +1220,10 @@
       "passed": false,
       "keywords_found": {
         "immunizations": true,
-        "enroll": false,
+        "enroll": true,
         "EPS": false
       },
-      "answer": "Based on the context provided, the specific list of required immunizations is not detailed in the handbook excerpt. However, the context does state that:\n\n- Parents/guardians must provide proof of required immunizations as specified by the **Washington Department of Health** using a completed **Certificate of Immunization Status (CIS)** form.\n- All immunization records must be **medically verified** (from a healthcare provider).\n- Students **cannot start attending school** until the completed CIS and/or Certificate of Exemption (COE) is on file.\n\nFor the specific vaccines required, the handbook directs families to check the **Washington State Department of Health website**:\n**www.doh.wa.gov/CommunityandEnvironment/Schools/Immunization/VaccineRequirements.aspx**\n\nFor **preschool entry**, the handbook mentions vaccines including Hepatitis B, DTP, HIB, Polio, PCV, MMR, and Varicella, but advises checking with your student's school for the number of doses needed.\n\nFor more information, contact your student's school directly."
+      "answer": "Based on the context provided, the handbook does not specify the **exact list of required immunizations** for enrollment in Everett Public Schools. However, it does state that:\n\n- Parents/guardians must provide proof of required immunizations **as specified by the Washington Department of Health** using a completed **Certificate of Immunization Status (CIS)** form.\n- For **preschool entry**, the required doses include: **Hepatitis B, DTP, HIB, Polio, PCV, MMR, and Varicella**.\n- For **pre-kindergarten requirements**, parents are directed to check the Washington State Department of Health website at: **www.doh.wa.gov/CommunityandEnvironment/Schools/Immunization/VaccineRequirements.aspx**\n\nFor the complete and specific list of required immunizations, I would recommend contacting your student's school directly or visiting the Washington State Department of Health website linked above."
     },
     {
       "id": 93,
@@ -1235,7 +1235,7 @@
         "medication": true,
         "school policy": true
       },
-      "answer": "## Medication at School Policy\n\nBased on the handbook, the following requirements must be met to administer medication at school:\n\n1. **Authorization Form**: A completed **Medication Authorization Order form** must be provided, signed by **both**:\n   - The Licensed Healthcare Provider (LHCP)\n   - The parent/guardian\n\n2. **Proper Labeling**: The medication must be in the **original, properly labeled container**, which applies to:\n   - Prescription medications\n   - Over-the-counter (OTC) medications\n   - Samples\n\n### Liability\n> Everett Public Schools **accepts no responsibility** for adverse reactions when the medication is dispensed or administered in accordance with the LHCP order.\n\nThis policy is governed by **Policy 3416/Procedure 3416P, Medication at School**.\n\n---\n\n*For additional details or specific questions, please contact your student's school directly.*"
+      "answer": "## Medication at School Policy\n\nBased on the handbook, the following requirements must be met for medication to be administered at school:\n\n1. **Authorization Form**: A completed **Medication Authorization Order form** must be provided, signed by both:\n   - The Licensed Healthcare Provider (LHCP)\n   - The parent/guardian\n\n2. **Proper Labeling**: The medication must be in the **original, properly labeled container**, including any over-the-counter (OTC) medications and samples.\n\n### Important Note on Liability\n> Everett Public Schools **accepts no responsibility** for adverse reactions when the medication is dispensed or administered in accordance with the LHCP order.\n\nThis policy is governed by **Policy 3416/Procedure 3416P, Medication at School**.\n\n---\n\n*For more specific questions about medication administration, please contact your student's school directly.*"
     },
     {
       "id": 94,
@@ -1247,7 +1247,7 @@
         "student health emergency": false,
         "school": true
       },
-      "answer": "## Student Health Emergencies\n\nBased on the provided context, there is **limited specific information** about general health emergency procedures. However, the handbook does address **life-threatening health conditions** specifically:\n\n### Life-Threatening Health Conditions\nFor students with conditions that could cause **danger of death during the school day** (such as severe reactions to bee stings, food allergies, asthma, diabetes, or seizure disorders), the school requires:\n\n- An **Individual Health Care Plan (IHP)**, including an individual emergency plan element, prepared by a **district registered nurse**\n- A **medication or treatment order** from the child's licensed health care provider **prior to attendance**\n- Without these documents, the child **will be excluded from school** in accordance with federal requirements\n\n### Important Notes\n- Parents/guardians should **contact their student's school** for more information about life-threatening health condition plans\n- Medications administered at school must follow proper authorization procedures, and the district **accepts no responsibility for adverse reactions** when medication is dispensed according to the licensed healthcare provider's order\n\n---\n\n> \u26a0\ufe0f *For more detailed emergency health procedures, I recommend contacting your student's school directly or visiting **everettsd.org** for additional information not covered in this context.*"
+      "answer": "Based on the provided context, there is **limited specific information** about general student health emergencies. However, here is what the handbook does address related to student health situations:\n\n## Life-Threatening Health Conditions\nFor students with **life-threatening conditions** (such as severe allergies, asthma, diabetes, seizure disorders, or bee sting reactions), the district:\n- Requires an **Individual Health Care Plan (IHP)**, including an individual emergency plan, prepared by a district registered nurse\n- Requires a **medication or treatment order** from the student's licensed health care provider prior to school attendance\n- Without these plans in place, **the student will be excluded from school** in accordance with federal requirements\n\n## Medication at School\n- Medications must be in their **original, properly labeled containers**\n- A completed **Medication Authorization Order form** signed by a Licensed Healthcare Provider and parent/guardian is required\n- The district **accepts no responsibility** for adverse reactions when medication is dispensed according to the healthcare provider's order\n\n## Extended Illness\n- If a student is confined to home or a facility for an extended period, the school will **arrange for assignments** to be completed at the place of confinement when practical\n\nFor more specific information about health emergencies, the handbook recommends **contacting your student's school directly**."
     },
     {
       "id": 95,
@@ -1260,20 +1260,20 @@
         "hearing screenings": true,
         "free": true
       },
-      "answer": "Based on the handbook, **yes**, Everett Public Schools does provide vision and hearing screenings. The context states:\n\n> *\"Each year, hearing and vision screenings are provided for students in kindergarten and grades one, two, three, five and seven.\"*\n\nHowever, the context does **not specifically mention** whether these screenings are free of charge. It only confirms they are provided annually for students in those specific grade levels. If a concern is found, parents are notified so they can follow up with their own health care provider."
+      "answer": "Based on the handbook, **yes**, Everett Public Schools does provide vision and hearing screenings to students **each year** \u2014 and the context indicates these are provided as a district service, with no mention of any cost to families.\n\nScreenings are conducted for students in the following grades:\n- **Kindergarten**\n- **Grades 1, 2, 3, 5, and 7**\n\nIf a concern is identified during the screening, **parents will be notified** of the results so they can follow up with their own health care provider.\n\n> *Note: While the context confirms screenings are provided, it does not explicitly use the word \"free.\" However, no cost or fee is mentioned.*"
     },
     {
       "id": 96,
       "category": "parent_resources",
       "question": "What resources are available for parents new to the district?",
       "source_page": "parent_resources",
-      "passed": false,
+      "passed": true,
       "keywords_found": {
         "resources": true,
         "parents": true,
-        "district": false
+        "district": true
       },
-      "answer": "## Resources for Parents New to Everett Public Schools\n\nBased on the available information, here are the resources available for new families:\n\n### Online Enrollment System\n- An **easy Online Enrollment system** accessible from any computer or mobile device\n- Takes approximately **30 minutes** to complete\n- Allows you to submit forms, upload documents, and track your progress all in one place\n\n### Getting Started Steps\n1. **Find My School & Route** tool to locate your neighborhood school based on your home address\n2. **Document upload capability** during online registration to save a trip to the school office\n3. **Create a New Account** through ParentVUE to begin the enrollment process\n\n### Direct Support\n- **School registrars** are available to assist with document submission and enrollment questions\n- **Schools Contact Information** is available on the enrollment page for enrollment-related inquiries\n\n### Academic Programs Available\n- Full-day, state-funded **Kindergarten**\n- **Choice Programs** (IB, Dual Language, Sequoia HS, etc.)\n- **ECEAP** free preschool for qualifying families\n- **CTE Signature STEM Program**\n- **Port Gardner School** for home-based education support\n\nFor further assistance, new families are encouraged to **contact their neighborhood school** directly."
+      "answer": "## Resources for Parents New to Everett Public Schools\n\nBased on the available information, here is what is available for parents who are new to the district:\n\n### Online Enrollment System\n- An **easy Online Enrollment system** accessible from any computer or mobile device\n- The process takes about **30 minutes** to complete\n- Allows you to **submit forms, upload documents, and track your progress** all in one place\n\n### Getting Started Steps\n1. **Find My School & Route** tool to locate your neighborhood school based on your home address\n2. Ability to **upload scanned or photographed documents** during registration\n3. A **step-by-step enrollment process** after creating a new ParentVUE account\n\n### Account Setup\n- New families can click **\"Create a New Account\"** and answer new family questions\n- A **welcome email** with a link to complete account creation will be sent after entering your name and email address\n\n### Additional Support\n- **School registrars** are available to assist with documents and enrollment questions\n- A **Schools Contact Information/Enrollment Contacts page** is available for reaching out directly to schools\n\n---\nFor enrollment-related inquiries, parents are encouraged to **reach out directly to their neighborhood school**."
     },
     {
       "id": 97,
@@ -1286,7 +1286,7 @@
         "sign up": false,
         "EPS": true
       },
-      "answer": "Based on the information provided in the context, I don't have any information about signing up for an EPS parent newsletter. This topic is not covered in the available context.\n\nFor assistance, I'd recommend reaching out directly to your neighborhood school or visiting the Everett Public Schools website for more details. You can find school contact information on the **School Enrollment Contacts page** referenced in the context."
+      "answer": "Based on the information provided in the context, I don't have any details about signing up for an EPS parent newsletter. This topic is not covered in the available sources.\n\nFor assistance with this question, I'd recommend **contacting your neighborhood school directly** or visiting the Everett Public Schools website at **everettsd.org** for more information."
     },
     {
       "id": 98,
@@ -1298,7 +1298,7 @@
         "resources": true,
         "non-English speaking families": true
       },
-      "answer": "## Resources for Non-English Speaking Families\n\nYes, Everett Public Schools does make accommodations for non-English speaking families. Based on the available information:\n\n- **Written Communications**: If a parent/guardian is **not fluent in English**, the school must make **reasonable efforts to provide information in a language in which the parent/guardian is fluent**. This applies specifically to notifications regarding student absences and their potential consequences.\n\nAdditionally, the district offers:\n\n- **Dual Language Spanish Immersion Program (K-5)**, which provides an environment for students to develop bilingualism and biliteracy skills in **both English and Spanish**.\n\n---\n\n> \ud83d\udca1 *For more specific information about language support services available to your family, we recommend contacting your neighborhood school directly, as the available context does not provide a comprehensive list of all language resources offered by the district.*"
+      "answer": "Based on the context provided, I can see that Everett Public Schools offers several **language support programs**, though the context doesn't specifically address resources for non-English speaking *families*. Here's what the context does mention that may be relevant:\n\n- **Language Development courses** (Levels 2, 3, and 4) are available for **Multilingual learners** who are developing English proficiency, focusing on reading, writing, listening, and speaking skills.\n\n- A **Dual Language Spanish Immersion program** (K-5) is available to help students develop bilingualism and biliteracy in both English and Spanish.\n\n- **Spanish for Heritage Speakers** courses (Levels 1 and 2) are offered for students who speak Spanish at home but have limited formal Spanish literacy education.\n\nHowever, the context provided **does not contain specific information about resources directly aimed at non-English speaking families** (such as translation services, family liaisons, or community outreach programs).\n\nFor more detailed information about family support resources, I'd recommend **contacting Everett Public Schools directly** through their website at **everettsd.org**."
     },
     {
       "id": 99,
@@ -1310,7 +1310,7 @@
         "cell phone policy": true,
         "class time": true
       },
-      "answer": "## Cell Phone Policy During Class Time\n\nBased on the handbook, the policy differs by school level:\n\n### Elementary & Middle School Students\n- Cell phones and other PEDs **must be powered off and stored** (e.g., in a backpack, locker, or other district-provided storage) during the school day.\n\n### High School Students\n- Cell phones and PEDs may **only be used during transition periods, at lunch, and before/after the school day**.\n- Students are **expected to silence their cell phones and PEDs before entering a classroom**.\n\n### Exception\nStudents with an **IEP, 504 Plan, or Individual Health Care Plan (IHP)** that includes specific accommodations for assistive technology may use a cell phone or PED during the school day, following the process outlined in their plan.\n\n> \u26a0\ufe0f Violations of this policy can result in **disciplinary action**, and the privilege of bringing a PED to school may be revoked."
+      "answer": "## Cell Phone Policy During Class Time\n\nBased on the handbook, the policy differs by school level:\n\n### Elementary & Middle School Students\n- Cell phones and PEDs must be **powered off and stored** (e.g., in a backpack, locker, or other district-provided storage) during the school day.\n\n### High School Students\n- Cell phones and PEDs may **only be used during transition periods, at lunch, and before/after the school day**.\n- Students are expected to **silence their devices before entering a classroom**.\n\n### Exception\nStudents with an **IEP, 504 Plan, or Individual Health Care Plan (IHP)** that includes specific accommodations for assistive technology may use a cell phone or PED during the school day, following the process outlined in their plan."
     },
     {
       "id": 100,
@@ -1322,7 +1322,7 @@
         "dress code policy": true,
         "EPS schools": false
       },
-      "answer": "## Everett Public Schools Dress Code Policy\n\nBased on the handbook, students and parents may determine personal dress and grooming standards, **provided that student dress and grooming shall not:**\n\n1. Lead school officials to reasonably believe it will **disrupt, interfere with, disturb, or detract** from the school environment or educational objectives\n2. Create a **health or safety hazard** to the student or others\n3. Create an atmosphere where **intimidation, overt gestures, or threats of violence** hinder someone's well-being\n4. **Imply gang or hate group membership** through written communication, marks, drawings, tattoos, paintings, designs, or emblems on property or one's person\n\n### Specifically Prohibited Content:\n- Obscene, sexual, drug, alcohol, or tobacco-related messages\n- Gang-related apparel\n\n### Exceptions:\n- \u2705 Uniforms of **nationally recognized youth organizations**\n- \u2705 Clothing worn in **observance of a student's religion**\n\n### Consequences:\nStudents who violate the dress code may be **asked to make corrections**, and if they refuse, parents will be notified. Students may be **suspended** if circumstances warrant, and may be **removed from extracurricular activities** for dress code violations related to those activities."
+      "answer": "## Everett Public Schools Dress Code Policy\n\nBased on the handbook, students and parents may determine personal dress and grooming standards, **provided that student dress and grooming shall NOT:**\n\n1. Lead school officials to reasonably believe it will **disrupt, interfere with, disturb, or detract** from the school environment or educational objectives\n2. Create a **health or safety hazard** to the student or others\n3. Create an atmosphere where a student, staff, or other person's well-being is hindered by **undue pressure, intimidation, or threat of violence**\n4. **Imply gang or hate group membership** through written communication, marks, drawings, tattoos, paintings, designs, or emblems on property or one's person\n\n### Specifically Prohibited:\n- Obscene, sexual, drug, alcohol, or tobacco-related messages\n- Gang-related apparel or gestures symbolizing gang membership\n\n### Exceptions:\n- \u2705 **Uniforms of nationally recognized youth organizations** are not subject to this policy\n- \u2705 **Clothing worn in observance of a student's religion** is not subject to this policy\n\n### Extracurricular Activities:\nPrincipals, in connection with coaches or sponsors, may additionally regulate dress if it creates a **safety hazard** or **interferes with the activity's goals**.\n\nStudents who violate dress code rules may face discipline, including suspension or removal from extracurricular activities."
     }
   ]
 }

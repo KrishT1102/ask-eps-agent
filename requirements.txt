@@ -1,0 +1,8 @@
+streamlit
+chromadb
+anthropic
+python-dotenv
+pypdf
+requests
+beautifulsoup4
+rank-bm25
