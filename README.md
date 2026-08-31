@@ -1,29 +1,64 @@
-# ask-eps-agent
-AI Agent that answers any question about Everett Public Schools - built with Python, RAG and Claude AI
+# Ask EPS Agent
 
-## Problem
-Parents and students click through dozens of pages on everettsd.org
-to find basic information.
+### AI-Powered Question Answering for Everett Public Schools
 
-## Solution
-Ask any question, get an instant answer with a citation to the source page.
+**[Try the live app here](https://askepsagent.streamlit.app/)**
 
-## How it Works
-Uses an AI Agent to run through the various pages throughout everett public schools website and extracts the information and stores it into a library which is then used to answer questions from the user 
+Built by Krish Thammineni | Rising 11th Grade | Everett Public Schools | Summer 2026
 
-Flow diagram:
-Question -> ChromaDB -> Claude -> Answer
+---
 
-## Knowledge Base
-- Web page chunks: 175
-- PDF chunks: 137
-- Total chunks: 312
+## The Problem
 
-## Accuracy
-Improved from 82% to 90% by upgrading to semantic search.
+Everett Public Schools serves 20,000+ students across 27 schools. Finding basic information - school hours, lunch menus, enrollment steps, and holiday dates - requires clicking through dozens of web pages and PDF documents.
+
+Parents and students waste time. Simple questions go unanswered.
+
+## My Solution
+
+An AI agent that crawls the EPS website and PDF documents, stores the content in a vector database, and answers questions instantly with source links to the relevant official page.
+
+
+## How It Works
+
+1. **Scraper**: Fetches 20+ pages from everettsd.org automatically.
+2. **PDF Extractor**: Reads school handbooks and policy documents.
+3. **Cleaner**: Removes navigation noise from raw content.
+4. **Chunker**: Splits content into searchable pieces.
+5. **ChromaDB**: Stores chunks as vectors for semantic search.
+6. **RAG Pipeline**: Finds relevant chunks, then asks Claude to answer.
+7. **Streamlit UI**: Provides a chat interface with citations and source links.
+
+## Results
+
+- Accuracy: 90% on the project evaluation suite.
+- Knowledge base: 394 chunks from web pages and PDFs.
+- Real users: [number] EPS families have used the app.
+- Pitched to: Everett Public Schools district leadership.
 
 ## Tech Stack
-- Python
-- ChromaDB
-- Claude AI
-- RAG
+
+| Tool | Purpose |
+| --- | --- |
+| Python | Core language |
+| ChromaDB | Vector database for semantic search |
+| Anthropic Claude API | AI answers with RAG |
+| Streamlit | Web application interface |
+| pypdf | PDF text extraction |
+| BeautifulSoup | Web page scraping |
+| Git/GitHub | Version control |
+
+## What I Learned
+
+- How RAG (Retrieval Augmented Generation) works in practice.
+- The difference between keyword search and semantic search.
+- How to clean and structure real-world messy data.
+- Prompt engineering to improve AI accuracy.
+- Deploying a live web application.
+- How careful retrieval and source selection affect the reliability of an AI answer.
+- How to turn feedback from real users into focused improvements.
+- How to build and evaluate an AI project for a real community need.
+
+## About the Builder
+
+I am a rising 11th grader at Henry M. Jackson Highschool who plays basketball and loves building things. I built this because my own family struggled to find information on the EPS website. I wanted to solve a real problem in my community using the same AI techniques used by professionals at Google, Microsoft, and Anthropic.
