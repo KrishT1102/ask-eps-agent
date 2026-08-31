@@ -47,6 +47,11 @@ with st.sidebar:
     if st.button('Clear Conversation'):
         st.session_state.messages = []
         st.rerun()
+    st.divider()
+    st.markdown('**Found a wrong answer?**')
+    feedback_url = 'https://forms.gle/yQKb5ZKAEhxmTE458'
+    st.markdown(f'[Report an issue]({feedback_url})')
+    st.markdown('Your feedback makes this better!')
 
 # Load agent — cached so it only loads once
 @st.cache_resource
