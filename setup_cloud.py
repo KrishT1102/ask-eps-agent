@@ -1,3 +1,4 @@
+import hashlib
 import json
 from pathlib import Path
 
@@ -16,6 +17,8 @@ def build_db_if_needed():
             'Ensure data/chunks/all_chunks.json is included in the deployment.'
         )
 
+    chunks_bytes = chunks_path.read_bytes()
+    chunks_hash = hashlib.sha256(chunks_bytes).hexdigest()
     with chunks_path.open(encoding='utf-8') as f:
         chunks = json.load(f)
     if not chunks:
@@ -28,7 +31,12 @@ def build_db_if_needed():
     except chromadb.errors.NotFoundError:
         collection = None
 
-    if collection is not None and collection.count() == len(chunks):
+    if (
+        collection is not None
+        and collection.count() == len(chunks)
+        and collection.metadata
+        and collection.metadata.get('chunks_sha256') == chunks_hash
+    ):
         print(f'ChromaDB is ready with {collection.count()} chunks')
         return
 
@@ -38,7 +46,10 @@ def build_db_if_needed():
     print('Building ChromaDB from chunk data...')
     collection = client.get_or_create_collection(
         name='eps_knowledge',
-        metadata={'hnsw:space': 'cosine'},
+        metadata={
+            'hnsw:space': 'cosine',
+            'chunks_sha256': chunks_hash,
+        },
     )
 
     for i in range(0, len(chunks), 50):

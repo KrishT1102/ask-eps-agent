@@ -29,6 +29,18 @@ An AI agent that crawls the EPS website and PDF documents, stores the content in
 6. **RAG Pipeline**: Finds relevant chunks, then asks Claude to answer.
 7. **Streamlit UI**: Provides a chat interface with citations and source links.
 
+## Refreshing the Knowledge Base
+
+The deployed app does not automatically crawl EPS. To refresh its source data, run these from the project folder in an activated Python environment:
+
+1. `python scraper.py` — fetches the configured EPS web pages.
+2. `python download_eps_pdfs.py` — downloads the configured PDF files. Check that the calendar PDF is the current official version.
+3. `python pdf_extractor.py` — extracts text from downloaded PDFs.
+4. `python clean_data.py` and `python chunker.py` — rebuild the cleaned content and `data/chunks/all_chunks.json`.
+5. Review the refreshed calendar/course content, then commit and push `data/chunks/all_chunks.json` to GitHub. Streamlit Cloud rebuilds ChromaDB from that file when the app restarts.
+
+Run the scraper and PDF download steps periodically and whenever EPS publishes new calendars or policy documents. Check their output for failed downloads; failed sources may otherwise remain stale.
+
 ## Results
 
 - Accuracy: 90% on the project evaluation suite.

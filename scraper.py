@@ -14,12 +14,11 @@ PAGES = {
 
 "employment": "https://www.everettsd.org/eps-employment",
 "payments": "https://www.everettsd.org/payments",
-"special_ed": "https://www.everettsd.org/special-education",
-"counseling": "https://www.everettsd.org/counseling",
+"special_ed": "https://www.everettsd.org/special-services",
+"counseling": "https://www.everettsd.org/student-support-services",
 "athletics": "https://www.everettsd.org/athletics",
-"summer_programs": "https://www.everettsd.org/summer-programs",
-"health": "https://www.everettsd.org/health-services",
-"parent_resources":"https://www.everettsd.org/parent-resources",
+"health": "https://www.everettsd.org/fs/pages/43673",
+"parent_resources":"https://www.everettsd.org/families/overview",
 }
 
 os.makedirs('data/raw', exist_ok=True)
@@ -29,6 +28,7 @@ def scrape_page(name, url):
         print(f'Scraping: {name}...')
         headers = {'User-Agent': 'Mozilla/5.0'}
         response = requests.get(url, headers=headers, timeout=10)
+        response.raise_for_status()
         soup = BeautifulSoup(response.text, 'html.parser')
         for tag in soup(['nav','footer','script','style','header']):
             tag.decompose()

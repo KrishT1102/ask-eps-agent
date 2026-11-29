@@ -3,15 +3,15 @@ import os
 
 # Map each PDF file to its source URL
 PDF_SOURCES = {
-    'student_handbook.pdf': 'https://www.everettsd.org/student-handbook',
+    'student_handbook.pdf': 'https://www.everettsd.org/students/student-handbook',
     'athletic_handbook.pdf': 'https://www.everettsd.org/athletics',
     'athletics.pdf': 'https://www.everettsd.org/athletics',
     'guidance_for_families.pdf': 'https://www.everettsd.org/special-services/guidance-for-families',
     'international_baccalaureate_ib.pdf': 'https://www.everettsd.org/choice-programs/international-baccalaureate-ib',
     'transportation.pdf': 'https://www.everettsd.org/transportation',
     'safety_security.pdf': 'https://www.everettsd.org/safety-security',
-    'school_calendar.pdf': 'https://www.everettsd.org/district-calendar',
-    'meal_application.pdf': 'https://www.everettsd.org/food-nutrition-services',
+    'school_calendar.pdf': 'https://docushare.everett.k12.wa.us/docushare/dsweb/Get/Document-147280/2026-27%20At-A-Glance%20Student%20Calendar%20Pending%20Approval%20ENGLISH%20(3).pdf',
+    'meal_application.pdf': 'https://www.everettsd.org/food-nutrition-services/child-nutrition-eligibility-and-education-benefit-application',
     'EPS-HS Course Catalog Book Document 2026-27.pdf': 'https://docushare.everett.k12.wa.us/docushare/dsweb/Get/Document-122713/EPS-HS%20Course%20Catalog%20Book%20Document%202026-27.pdf',
     'middle_school_course_catalog_2026_2027.pdf': 'https://www.everettsd.org/middle-school-course-catalog',
 }

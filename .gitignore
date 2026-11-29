@@ -10,6 +10,7 @@ __pycache__/
 data/
 *.pdf
 !data/
+data/*
 !data/chunks/
 data/chunks/*
 !data/chunks/all_chunks.json

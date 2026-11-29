@@ -10,9 +10,9 @@ Transportation Department Services:
 Schedules and routes daily school bus transportation.
 Provides buses for vocational education, athletic events, and extracurricular trips.
 Coordinates with state and local officials on road construction, new housing developments, and conditions affecting student transportation.
-2025-26 Find My School & Route    2025-26 Bus Routes by School
+2026-27 Find My School & Route    2026-27 Bus Routes by School
 Kindergarten through 12th-grade students who live more than a half-mile walking distance from school can ride a bus. We may make exceptions for students who live where conditions make walking to and from school hazardous.
-Eligibility and exceptions are guided by the Washington State Department of Transportation’s School Walk and Bike Routes: A Guide for Planning and Improving Walk and Bike to School Options for Students
+Eligibility and exceptions are guided by the Washington State Department of Transportation’s School Walk and Bike Routes: A Guide for Planning and Improving Walk and Bike to School Options for Students.
 CONTACT INFORMATION
 Transportation
 425-385-4144
@@ -29,13 +29,8 @@ Approval For The Use Of Private Vehicle: Employee
 Approval For The Use Of Private Vehicle: Non-Employee Adult
 Overnight, Out-of-State, and International Travel Report
 School bus forms:
-2025-26 Permission to Release Student - Authorization for pick-up for non-guardians or 1-12 sped student drop-alone
-2025-26 Permission to Release Student-Spanish
 2026-27 Permission to Release Student - Authorization for pick-up for non-guardians or 1-12 sped student drop-alone
 2026-27 Permission to Release Student - Spanish
-2025-26 Request for transportation change - For students wanting to ride a bus to an address other
-than the primary home address
-2025-26 Request for transportation change - Spanish
 2026-27 Request for Transportation Change - For students wanting to ride a bus to an address other than the primary home address
 2026-27 Request for Transportation Change - Spanish
 Safe Walk Path Maps
@@ -66,14 +61,12 @@ Hours of Operations
 Transportation Staff
 Bill Noftz
 General Manager
-425-230-4629 (cell)
 wnoftz@durhamschoolservices.com
 Teddie Finicle
 Operations Supervisor
 tfinicle@durhamschoolservices.com
 Matt Hardoby
 Safety & Training Supervisor
-425-314-1012 (cell)
 mhardoby@durhamschoolservices.com
 Getting students to school safely, on time and ready to learn.
 Safety Tips
@@ -87,5 +80,6 @@ My Stop App
 The My Stop app lets families track their child’s school bus in real time. It provides estimated arrival times and updates for a safer, more convenient commute.
 It also helps parents plan their schedules better and stay informed about any delays or route changes.
 LEARN MORE
-Summer School Bus Routes
-2026 summer school bus routes
+After School Activity Bus Routes
+Find after-school activity bus routes for middle and high school students, with drop-off locations and estimated drop-off times.
+LEARN MORE
