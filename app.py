@@ -54,11 +54,23 @@ with st.sidebar:
     st.markdown('Your feedback makes this better!')
 
 # Load agent — cached so it only loads once
+def get_anthropic_api_key():
+    api_key = os.getenv('ANTHROPIC_API_KEY')
+    if not api_key:
+        try:
+            api_key = st.secrets['ANTHROPIC_API_KEY']
+        except Exception as exc:
+            raise RuntimeError(
+                'Set ANTHROPIC_API_KEY in the environment or Streamlit secrets.'
+            ) from exc
+    return api_key
+
+
 @st.cache_resource
 def load_agent():
     client = chromadb.PersistentClient(path='data/vectordb')
     collection = client.get_collection('eps_knowledge')
-    ai = anthropic.Anthropic(api_key=os.getenv('ANTHROPIC_API_KEY'))
+    ai = anthropic.Anthropic(api_key=get_anthropic_api_key())
     return collection, ai
 
 collection, ai_client = load_agent()
