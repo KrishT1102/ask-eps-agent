@@ -80,15 +80,26 @@ def ask_eps(question):
     is_ap_question = ' ap ' in f' {question_lower} ' or 'advanced placement' in question_lower
     is_calendar_question = any(keyword in question_lower for keyword in (
         'first day', 'start of school', 'start school',
-        'school year start', 'when does school start'
+        'school year start', 'when does school start', 'winter break',
+        'mid-winter break', 'spring break', 'holiday', 'school calendar',
+        'district calendar', 'no school'
     ))
     result_count = 8 if is_ap_question else 4
+    query_options = {}
+    if is_calendar_question:
+        query_options['where'] = {
+            'page_name': {'$in': ['calendar', 'school_calendar']}
+        }
     try:
-        results = collection.query(query_texts=[question], n_results=result_count)
+        results = collection.query(
+            query_texts=[question], n_results=result_count, **query_options
+        )
     except chromadb.errors.NotFoundError:
         load_agent.clear()
         collection, ai_client = load_agent()
-        results = collection.query(query_texts=[question], n_results=result_count)
+        results = collection.query(
+            query_texts=[question], n_results=result_count, **query_options
+        )
 
     if is_ap_question:
         existing_ids = set(results['ids'][0])
@@ -107,16 +118,6 @@ def ask_eps(question):
                     results['metadatas'][0].append(ap_results['metadatas'][i])
                     results['ids'][0].append(ap_results['ids'][i])
                     existing_ids.add(ap_results['ids'][i])
-
-    if is_calendar_question:
-        existing_ids = set(results['ids'][0])
-        calendar_results = collection.get(where={'page_name': 'calendar'})
-        for i, doc in enumerate(calendar_results['documents'][:2]):
-            if calendar_results['ids'][i] not in existing_ids:
-                results['documents'][0].append(doc)
-                results['metadatas'][0].append(calendar_results['metadatas'][i])
-                results['ids'][0].append(calendar_results['ids'][i])
-                existing_ids.add(calendar_results['ids'][i])
 
     context = ''
     sources = []
