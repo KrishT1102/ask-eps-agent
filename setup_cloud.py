@@ -1,33 +1,54 @@
-import os, json, chromadb
-from xmlrpc import client
+import json
+from pathlib import Path
+
+import chromadb
+
+
 def build_db_if_needed():
-    '''Build ChromaDB from chunks if it does not exist'''
-    db_path = 'data/vectordb'
-    chunks_path = 'data/chunks/all_chunks.json'
+    """Build or repair the persistent ChromaDB from the committed chunks."""
+    base_dir = Path(__file__).resolve().parent
+    db_path = base_dir / 'data' / 'vectordb'
+    chunks_path = base_dir / 'data' / 'chunks' / 'all_chunks.json'
 
-    # Skip if already built
-    if os.path.exists(db_path) and os.listdir(db_path):
-        return
-    
-    if not os.path.exists(chunks_path):
-        print('No chunks file found — skipping DB build')
-        return
-    
-    print('Building ChromaDB for first time...')
-    with open(chunks_path) as f:
+    if not chunks_path.is_file():
+        raise FileNotFoundError(
+            f'Required chunk data is missing: {chunks_path}. '
+            'Ensure data/chunks/all_chunks.json is included in the deployment.'
+        )
+
+    with chunks_path.open(encoding='utf-8') as f:
         chunks = json.load(f)
+    if not chunks:
+        raise ValueError(f'No chunks found in {chunks_path}')
 
-    os.makedirs(db_path, exist_ok=True)
-    client = chromadb.PersistentClient(path=db_path)
-    collection = client.get_or_create_collection('eps_knowledge')
+    db_path.mkdir(parents=True, exist_ok=True)
+    client = chromadb.PersistentClient(path=str(db_path))
+    try:
+        collection = client.get_collection('eps_knowledge')
+    except chromadb.errors.NotFoundError:
+        collection = None
+
+    if collection is not None and collection.count() == len(chunks):
+        print(f'ChromaDB is ready with {collection.count()} chunks')
+        return
+
+    if collection is not None:
+        client.delete_collection('eps_knowledge')
+
+    print('Building ChromaDB from chunk data...')
+    collection = client.get_or_create_collection(
+        name='eps_knowledge',
+        metadata={'hnsw:space': 'cosine'},
+    )
 
     for i in range(0, len(chunks), 50):
         batch = chunks[i:i+50]
         collection.add(
             documents=[c['text'] for c in batch],
-            ids= [c['id'] for c in batch],
+            ids=[c['id'] for c in batch],
             metadatas=[{'page_name': c['page_name'],
-                        'source_url': c['source_url']}
+                        'source_url': c['source_url'],
+                        'source_type': c.get('source_type', 'web')}
                        for c in batch],
         )
     print(f'Built DB with {collection.count()} chunks')
