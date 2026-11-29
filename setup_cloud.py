@@ -1,11 +1,18 @@
 import hashlib
 import json
 from pathlib import Path
+from threading import Lock
 
 import chromadb
 
+_BUILD_LOCK = Lock()
 
 def build_db_if_needed():
+    with _BUILD_LOCK:
+        _build_db_if_needed()
+
+
+def _build_db_if_needed():
     """Build or repair the persistent ChromaDB from the committed chunks."""
     base_dir = Path(__file__).resolve().parent
     db_path = base_dir / 'data' / 'vectordb'
